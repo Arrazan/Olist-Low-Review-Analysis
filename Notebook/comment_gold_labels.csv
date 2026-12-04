@@ -1,0 +1,1001 @@
+order_id,sample,main_topic,customer_want,recommend
+589eac637e68da58add10ee5e6710bac,tuning,Missing Item,Send Missing Item,Not Stated
+8cca30720d5165714d3c1d64cf85e34b,tuning,Damaged or Defective,No Request,Not Stated
+3993ec583d077dd338c870d8b1f8d213,tuning,Damaged or Defective,No Request,Not Stated
+2c06e80ee31e3bc878d17d0c6abb8f4c,tuning,Other Complaint,No Request,Not Stated
+0df7ce137bbb12afe0a4e2643c6c43ee,tuning,Other Complaint,No Request,Not Stated
+444134534ff42a9631f932653df1d132,tuning,Damaged or Defective,No Request,Not Stated
+ab1a70d5cd14419a6f2c2aca5ee8a79b,tuning,Missing Item,Send Missing Item,Not Stated
+f4644597165c84bebe72a057c53a0698,tuning,Missing Item,Send Missing Item,Not Stated
+f7772489190a216873e672f837696a40,tuning,Good Delivery,No Request,Not Stated
+74ee76f41c91df1fd8473a1fc19f362a,tuning,General Praise,No Request,Not Stated
+233d68955f53ddc70fdd403f7032c093,tuning,Good Delivery,No Request,Recommends
+fba65f440e70a49fc76b781c48ca3e62,tuning,Poor Quality,No Request,Not Stated
+60dd1f3b513374229c549a9a31475a54,tuning,Good Delivery,No Request,Not Stated
+483a06928959b498933c3b7efe98a755,tuning,Other Complaint,No Request,Not Stated
+d15b3189d76bdc8564bf65a99df1a379,tuning,Missing Item,Send Missing Item,Not Stated
+778b33a6ecdeb14d0fc40bdd972787bb,tuning,Not Received,Get My Order,Not Stated
+1cfc85fa3b31428092f247f88bc965a8,tuning,Not Received,Get My Order,Not Stated
+8b9c6ff3e8b2603f52a401024523d642,tuning,Not Received,Refund or Cancel,Not Stated
+62f7289ebfb6bb8bcf133442c92558d4,tuning,Wrong Item,No Request,Not Stated
+e2ba84b9fda1f36c6b2ae25097ef72e0,tuning,Poor Quality,No Request,Not Stated
+8d0b3f3857cad208492c3819a7a00d19,tuning,Damaged or Defective,No Request,Not Stated
+c8f6b2cfd4ae525f62e7f2af94f529d7,tuning,Other Complaint,No Request,Not Stated
+17b18aa0bfdcebddefdf2d7da5718181,tuning,Good Delivery,No Request,Recommends
+4f4830984a832508339321d903174164,tuning,Other Complaint,No Request,Not Stated
+c6b37cfa2d17a760c682701046e18e91,tuning,Wrong Item,Exchange or Return,Not Stated
+e838452caf63df94d1fc9a3253734414,tuning,Other Complaint,No Request,Not Stated
+99f48f57d8e3a6f6bcc13902ee0067c7,tuning,General Praise,No Request,Recommends
+a66765fe402323e56c6304674dea53ec,tuning,Wrong Item,No Request,Not Stated
+f442e8ce7252d20139480cdb55291b5c,tuning,Good Delivery,No Request,Not Stated
+dbb320039cf47fdcb45445cfb453689d,tuning,Missing Item,Send Missing Item,Not Stated
+6bb2dae600af273ea2bf76856368fa70,tuning,Missing Item,Send Missing Item,Not Stated
+6ab1e9ffa5914f8b0f2c4f4eb98e5a2f,tuning,Good Delivery,No Request,Recommends
+e415f12eab73fc5ed2c7de3cc29e5ecc,tuning,Good Delivery,No Request,Not Stated
+e5507d205012f77887831308321ac9e3,tuning,Wrong Item,No Request,Not Stated
+f585ab48a4d0027744dd2912cb42a2cb,tuning,Missing Item,Send Missing Item,Not Stated
+3d6031aba8562253267cc241b6113b98,tuning,Not Received,Get My Order,Not Stated
+e393acae9e64be5b2a7d48ef2ae87710,tuning,Damaged or Defective,No Request,Not Stated
+9bd6d37e37d191076a471a8f72b942b0,tuning,Wrong Item,No Request,Not Stated
+566c5bff1142c9d6003a83fd2e8ad1e5,tuning,Not Received,Refund or Cancel,Not Stated
+d9009d1d046dfcfcdc8deb608482e570,tuning,Good Delivery,No Request,Not Stated
+30d26db01f4ba88841bfbdbf5aaa8711,tuning,Late Delivery,No Request,Not Stated
+1a13ca44eb6a81849dac4aca572b5694,tuning,Good Product,No Request,Not Stated
+f0a3681de8bc46b204500087357b2a89,tuning,Good Product,No Request,Not Stated
+9ab0996e3fa56c0c453bdaa598164273,tuning,Unclear,No Request,Not Stated
+201164b89baf9300df72f328a6e5842e,tuning,Not Received,Get My Order,Not Stated
+7f8cb0e907ae9dc4012ffab6fe6f738b,tuning,Good Delivery,No Request,Not Stated
+ed2c57fed139a0eca6a0204624201f0c,tuning,Good Delivery,No Request,Not Stated
+7729bd24067381622a58a0231d77fe2d,tuning,Missing Item,Send Missing Item,Not Stated
+0660b9ab6d1e2653ba4395a095e58cad,tuning,Not Received,Get My Order,Not Stated
+cc61a8a634ed495116b2ce1fc8d1a1e1,tuning,Not Received,Get My Order,Not Stated
+5ba96da244b3eb9310e1f91bc3c6acff,tuning,Poor Quality,No Request,Not Stated
+b13ea9f410b092728700af281c0b3663,tuning,Good Delivery,No Request,Not Stated
+4186a414a7029f2b82f4a83d93151ef6,tuning,General Praise,No Request,Recommends
+c9cf685a5970016a369f50c8f42e87b9,tuning,Good Product,No Request,Recommends
+133653359984cfee2030890e2e117e8b,tuning,Good Delivery,No Request,Recommends
+a92334f188d0def0f230671c7dec9b0e,tuning,Missing Item,Send Missing Item,Not Stated
+ae2d7541c0bf40bcdf14b7fe20c00eb1,tuning,Late Delivery,No Request,Warns Against
+48ccdeef5374f816e8e7112ce99c8076,tuning,Other Complaint,No Request,Not Stated
+3d6649f7e65c20a889ba38be4a54fcd3,tuning,Good Delivery,No Request,Not Stated
+86578f0c3f981f1375949e7239ae1adb,tuning,Damaged or Defective,No Request,Not Stated
+2f051c48f79c5d8bd789e2f51f24700e,tuning,Poor Quality,No Request,Not Stated
+7f12656efc70e6657b398d760df1f8d0,tuning,Damaged or Defective,No Request,Not Stated
+d211250c55eeca57b507cfe8e97e8d7d,tuning,Poor Quality,No Request,Not Stated
+25735b38f376510aa1e9762e25343124,tuning,Other Complaint,No Request,Not Stated
+e7a8ad4c0e5f135b0e6502878f493e2d,tuning,Damaged or Defective,No Request,Not Stated
+c106f2772c1c3227637339f5d1833f5f,tuning,Poor Quality,No Request,Not Stated
+28b3a0c20aef4102b44f6928bdcffc7d,tuning,Missing Item,Send Missing Item,Not Stated
+1dbf0806fc07152b9dc46b352e62c8b8,tuning,Late Delivery,No Request,Not Stated
+2b2e47d32f64348664d0b1c367308a67,tuning,Not Received,Get My Order,Not Stated
+e215d6f06aeb94e2f6359a86e58dd39c,tuning,Good Product,No Request,Not Stated
+f0bf41cba5c2794ccebd7ab9a6abc27d,tuning,Good Delivery,No Request,Not Stated
+284e6746559a13cf16f5941bc6872c4a,tuning,Other Complaint,Refund or Cancel,Not Stated
+f1a24be96cc3d824b45822be11fede0d,tuning,Not Received,Get My Order,Not Stated
+52ea9e95e801ad09b7489b89c3b49dea,tuning,Missing Item,Send Missing Item,Not Stated
+4bd15305c0c5f4d4d82b85f163b53954,tuning,Missing Item,Send Missing Item,Not Stated
+ad1b24e31eda83c8bf2123f3961f588a,tuning,Late Delivery,Get My Order,Recommends
+e5ea36284ceebc6c0ee38a30f70e357a,tuning,Good Product,No Request,Not Stated
+2cce0ab2d6614c249034fa8db2148498,tuning,Poor Quality,No Request,Not Stated
+b8a3faed0f5c557b7d0e55a9040c684f,tuning,Missing Item,Send Missing Item,Not Stated
+672bd629a3a3fb9f16b9147ce8ccfb69,tuning,Wrong Item,No Request,Not Stated
+0b16257b1b7ee0922ea03954f2cae85a,tuning,Not Received,Get My Order,Recommends
+2cb5ed8e391a8ef966fe938d480510b1,tuning,Late Delivery,No Request,Not Stated
+df0bfbf54e085e793d7b164f7c4304e1,tuning,Good Product,No Request,Not Stated
+bdd374a843bda6af81c48e0680622729,tuning,Not Received,Get My Order,Not Stated
+40d702a17a6d8b52548cb922505283a9,tuning,Damaged or Defective,No Request,Not Stated
+1c7a2b989035d96cd218d9b9f352c098,tuning,Poor Quality,No Request,Not Stated
+98991dc034323e310fdd97b8af6064b0,tuning,Good Delivery,No Request,Not Stated
+6680b708c88b83d3a02d475faf4d9b0d,tuning,Damaged or Defective,No Request,Not Stated
+f7e9a79b157a77f2b176767e16124553,tuning,Not Received,Get My Order,Recommends
+5c39ea77aeff2cf75f3eb07b78d3c13c,tuning,Good Delivery,No Request,Recommends
+2a7dcb1d34aa5213ba51c0997b843fc3,tuning,Good Product,No Request,Not Stated
+a10eaf1d37ed2040bb65b479fccc8bf5,tuning,Not Received,Get My Order,Not Stated
+2a834f698c8b713627f7729b9c164746,tuning,Wrong Item,No Request,Not Stated
+857dfb7747277538e123a9086b873cc7,tuning,Missing Item,Send Missing Item,Not Stated
+14ed10674adcf55aeb8ff2f20c66006e,tuning,Good Delivery,No Request,Not Stated
+cec9f2d01230a5ec8b92b222bdcb3c41,tuning,Missing Item,Send Missing Item,Not Stated
+b3f1a526de73a85b4e83ac77cd483a05,tuning,Late Delivery,No Request,Not Stated
+8ac09207f415d55acff302df7d6a895c,tuning,Good Delivery,No Request,Not Stated
+8fb0ae76c2b0405cb99251c49e2b251f,tuning,Poor Quality,No Request,Not Stated
+727c518f08e50c90816678d404111db2,tuning,Missing Item,Send Missing Item,Not Stated
+c3d42c4d02c4f04fd1787dda7d49ea99,tuning,Good Delivery,No Request,Not Stated
+b48623681f64bf6e435076c84b3eb077,tuning,Wrong Item,No Request,Not Stated
+5f2f36a9d5be0e9e97a5b412f4519ba6,tuning,Not Received,Get My Order,Not Stated
+284039cca9a61886953286f5dae55fdf,tuning,Good Product,No Request,Not Stated
+46bd1a27e10461c5139b6c7fc349b6ec,tuning,Wrong Item,No Request,Not Stated
+01633cfec0376ac9f2606e271ede5574,tuning,Poor Quality,No Request,Not Stated
+d32800fe9aa5928f98b923bfaa6e7a9b,tuning,Good Delivery,No Request,Recommends
+7a571da00e7b58c32fce2e6eb560dbde,tuning,Poor Quality,No Request,Not Stated
+65475724044e5b94d968124fa141af0c,tuning,Not Received,No Request,Not Stated
+7a7e5969f44acc496be638c300cc3591,tuning,Other Complaint,Refund or Cancel,Not Stated
+e35bd284b205ea082108ae3703c84428,tuning,General Praise,No Request,Not Stated
+7de22a4935b90873ea2bde9e05fef9f2,tuning,General Praise,No Request,Not Stated
+d1e15a79329ed78d7982521b3b3b2a8f,tuning,Good Delivery,No Request,Not Stated
+82b8501b11a46fc08df6bb260ac4e40b,tuning,Damaged or Defective,No Request,Warns Against
+b571f972f69a2f91ebd89ed09a6ebf42,tuning,Other Complaint,Exchange or Return,Not Stated
+86750203b5e14b3a36c7a0c8612c8b8f,tuning,Late Delivery,No Request,Not Stated
+0551ab30e952cbf19e26f0f6baab13a6,tuning,Other Complaint,No Request,Not Stated
+88c33b2b9b484cba6a371fb39f8b2882,tuning,Other Complaint,No Request,Not Stated
+aca5ef1d6df08d476703f538ba867594,tuning,Other Complaint,No Request,Not Stated
+fe4979a6778e2fa4ae731cbe532d30e0,tuning,Not Received,Get My Order,Not Stated
+74482752946085825e5c3270eec7d3a4,tuning,Missing Item,Send Missing Item,Not Stated
+f6e9580f8deef178a36961e557370459,tuning,Good Delivery,No Request,Not Stated
+223ef7962a63cdbd408657fad00148ab,tuning,Good Delivery,No Request,Recommends
+1cb38ae65fed9fa76684ac28035d4350,tuning,Not Received,Get My Order,Not Stated
+eca71337cf21604694b68488edfa6d86,tuning,Wrong Item,Exchange or Return,Not Stated
+1bc7434bd3185b311a6d4016a03ea06a,tuning,Not Received,Get My Order,Not Stated
+b3298cf726e74882e77238c731e53f30,tuning,Poor Quality,No Request,Not Stated
+b4ede4780b5949c4abac521f465b05d8,tuning,Other Complaint,No Request,Not Stated
+ce500b2ca0d960f937fb4d24282d3291,tuning,Not Received,Get My Order,Not Stated
+8a8d4f2c50daf68104823637fbb01111,tuning,Good Delivery,No Request,Not Stated
+fb3cf8c9eb2412b0edc0a00a8f43a869,tuning,General Praise,No Request,Not Stated
+fd966686fa519b004275d0f422800a60,tuning,Missing Item,Send Missing Item,Not Stated
+04d545b51bf8586200b03f1e22db97e2,tuning,Good Product,No Request,Not Stated
+8f1327c6715c7cc4ed142be589174903,tuning,General Praise,No Request,Recommends
+1e91914c9706a5d4665b8c5a6294b107,tuning,Damaged or Defective,No Request,Not Stated
+df5c9b471c8cb2bf4fd5d986d8811ed1,tuning,Good Product,No Request,Not Stated
+b9a703ce4f5ae752f1ea894775d250ff,tuning,Damaged or Defective,Exchange or Return,Not Stated
+3ab4eea6776259ae8dfbabaeffece352,tuning,Good Product,No Request,Not Stated
+08d8b17740615b3cbe884f58173de3c1,tuning,Late Delivery,No Request,Not Stated
+57f49d7a95cd831411b2ccf01fb36b67,tuning,Not Received,Get My Order,Not Stated
+b22d5e326467a7e6ce236f3bc54bfde5,tuning,Poor Quality,No Request,Warns Against
+0f9cc7808799d149c260814488be8e26,tuning,Good Delivery,No Request,Not Stated
+867318eda451a721d23a5e0fbc82fcc9,tuning,Missing Item,Send Missing Item,Not Stated
+05b45bd050b8c16805abca656246149b,tuning,Not Received,Get My Order,Warns Against
+374287ecf047f9180fdb554bc4ae1c1d,tuning,Not Received,Get My Order,Not Stated
+80fcac926630a1f8dac09acd966434ed,tuning,Damaged or Defective,No Request,Warns Against
+a3f77b12916a4990f41ebed970bcdb92,tuning,Poor Quality,No Request,Not Stated
+4ab2f2ac4c50d1a98dab6d9541a633ee,tuning,Damaged or Defective,No Request,Not Stated
+f8e3202e9cd8c0fa7214e81340786b36,tuning,Missing Item,Send Missing Item,Not Stated
+d3a49d9f4c7efe1107f8a4a8c140af05,tuning,Damaged or Defective,No Request,Not Stated
+0c3a7b14aa5e70ef5991122f6bb552de,tuning,Good Product,No Request,Not Stated
+afa82d070bcac12eae0dd2f73d9debc8,tuning,Missing Item,Send Missing Item,Not Stated
+5e605c248def72c23690c44126f8ecb6,tuning,General Praise,No Request,Not Stated
+7fa8926e5fcb57beadd6baadcc093689,tuning,Poor Quality,No Request,Not Stated
+3ea870dceaaf86d0d1f024d34139d5a5,tuning,Unclear,No Request,Not Stated
+2e514f06a55a990840cf3f7131b45f55,tuning,Missing Item,Send Missing Item,Not Stated
+5faa7dafdf19e1e0e96dc20cff3a5f6b,tuning,Not Received,Get My Order,Not Stated
+958aa1646dcfb7f03d8c959ba685afd2,tuning,Good Delivery,No Request,Not Stated
+df5db2ddf13eb709a018dea459afb4b5,tuning,Damaged or Defective,No Request,Not Stated
+93d350ebaa988529d9b1988c454035b2,tuning,Poor Quality,No Request,Not Stated
+8f403b0cd8695918b7937e91e5b39c5e,tuning,Not Received,Get My Order,Not Stated
+f5fcef5d7789fe60b872effa519c61f7,tuning,Other Complaint,Refund or Cancel,Not Stated
+75af1e1795850c2407c73221960b3d1f,tuning,Good Delivery,No Request,Not Stated
+1bdd4c66aa68cf72d2fc25b9f9e4bb48,tuning,Good Delivery,No Request,Not Stated
+3fdc7dae10900f3b484cae506870d823,tuning,Poor Quality,No Request,Not Stated
+7e05645577366863a93350aac5cc7de5,tuning,Damaged or Defective,No Request,Not Stated
+9914efa57f1a52e1c0a2735c0f927bbf,tuning,Missing Item,Send Missing Item,Not Stated
+11da60acfcd7ff313e1ef9c2f86029b9,tuning,Unclear,No Request,Not Stated
+ab2f2b70a35105e169d9fba7a65d3ac0,tuning,Good Delivery,No Request,Not Stated
+588650778ae3d824e5ff92a2bc391b9e,tuning,Other Complaint,No Request,Not Stated
+9e8c40945ca99090d64646771fb19a6d,tuning,Good Delivery,No Request,Recommends
+6c8d9c889ff58afb2ced2fdf22588b6e,tuning,Poor Quality,No Request,Not Stated
+5e3eb18fc8a18f4ce40f831b01532b4a,tuning,Other Complaint,No Request,Not Stated
+6139a798f92b14ad667f3a8fb8f78c4c,tuning,Other Complaint,No Request,Not Stated
+261a8ca735b8270388b09a99abbb1cff,tuning,Poor Quality,Refund or Cancel,Not Stated
+5380e1df2075d96eee6f72be7d0a0b7e,tuning,Good Delivery,No Request,Recommends
+d12d1afbf3c1f3356e80a5186ccfca67,tuning,Not Received,Get My Order,Not Stated
+88834299d278c558dc9d76e61f0c2388,tuning,Missing Item,Send Missing Item,Not Stated
+daa7bd63b41e09a4d28579829649e6a2,tuning,Good Product,No Request,Not Stated
+a2c0b2415d93b4f58c27e69c87035638,tuning,Wrong Item,No Request,Warns Against
+3165f39a78f513c0877dc0d1ad69683a,tuning,Other Complaint,No Request,Not Stated
+b75eb9360ab80bfd5c7ccf7270d447fb,tuning,Damaged or Defective,No Request,Not Stated
+74f6a72d401864d8a0d5b73e2533a3bb,tuning,Not Received,Get My Order,Not Stated
+ccbd198eb55e22f3b2240d1605961c5f,tuning,Damaged or Defective,No Request,Not Stated
+2b92e54af943b80a3cd1863fedfd6496,tuning,Good Product,No Request,Not Stated
+b78c17a6974789efd7a5a0cdaead0704,tuning,Wrong Item,No Request,Not Stated
+1a54edac5c05d136c2dd2203344e314e,tuning,Damaged or Defective,No Request,Not Stated
+0aea5ed8df108f7cb387c099ddec65c2,tuning,Late Delivery,No Request,Not Stated
+343289ff41523c04e591262e4af6a288,tuning,General Praise,No Request,Recommends
+31ebb964e83b9262b17cf1583a3eb45f,tuning,Missing Item,Send Missing Item,Not Stated
+ab4d0987c77bb6437a463c0b0af774e9,tuning,Not Received,Get My Order,Not Stated
+a9083ea133304692d6ef21706d3a7df6,tuning,Good Delivery,No Request,Not Stated
+0bd6ba2a0ad5458f31a20239363b2e00,tuning,Good Delivery,No Request,Not Stated
+5a90bdab22ab69f4095415dd55451b66,tuning,Not Received,Get My Order,Not Stated
+03e2511c3ad8af9188ef59218b1e8a2c,tuning,Not Received,Get My Order,Not Stated
+6a3118c2317bda57bdcc01ae7e014ec8,tuning,Good Delivery,No Request,Recommends
+0904fb2c91a18099a0b7315f1ac9501b,tuning,Not Received,Get My Order,Not Stated
+89fd0af8914b1f149a531f98a183a860,tuning,Missing Item,Send Missing Item,Not Stated
+7cb67275a494651008ed5b1f0353ddce,tuning,Poor Quality,No Request,Not Stated
+ee234bfd26ca588915483995d811c1d0,tuning,Late Delivery,No Request,Not Stated
+70e30fe7e59801eb344ca1f7e7f0cee6,tuning,Good Delivery,No Request,Recommends
+e2aa3c8ad14a870e32ae9718c84e0567,tuning,Other Complaint,No Request,Not Stated
+e12b47202bb4acb32f6862d4d9666a6c,tuning,General Praise,No Request,Not Stated
+6045586df3b03485018e77a6a16bf689,tuning,Other Complaint,No Request,Not Stated
+d9f0325894bf21440caaed1e42006eaa,tuning,Not Received,Refund or Cancel,Not Stated
+22268b58e6b35e218f4cf7928de636e4,tuning,Poor Quality,No Request,Not Stated
+0a70b96b1997e3c8953bfa4254ad1144,tuning,Good Delivery,No Request,Not Stated
+6cc62a2c76cd0e02344dd2b2486178e2,tuning,General Praise,No Request,Not Stated
+d7bcd768f38943877c3298667ecdfbdb,tuning,Good Delivery,No Request,Not Stated
+b523ce1995c46d7ad970da56cbf867e1,tuning,Wrong Item,No Request,Not Stated
+d147b8649ff39d53cabf136b36c79a13,tuning,Good Delivery,No Request,Not Stated
+979ec1f1f7bc95046f69f31d87b948d6,tuning,Missing Item,Send Missing Item,Not Stated
+ed12c1acf2aa565658a1353aa0443768,tuning,Damaged or Defective,No Request,Not Stated
+50b3cc3a81862626b3a95451c8928e19,tuning,Not Received,Get My Order,Not Stated
+d3b73e2ef2f6499b266d6ff81ac7efa6,tuning,Wrong Item,Exchange or Return,Not Stated
+d9ef01ac2f68b2c46dd0440941e6e70c,tuning,Poor Quality,No Request,Not Stated
+d04757c9594f6b1953682f34c0b1086c,tuning,Missing Item,Send Missing Item,Not Stated
+3ca573452c1546150e8fd1e02b5603a7,tuning,Good Delivery,No Request,Not Stated
+a5a83c95ed669b7ba0ddce1d761c191f,tuning,Other Complaint,Refund or Cancel,Not Stated
+5b9a1d812c91401093d659b221e17971,tuning,Poor Quality,No Request,Not Stated
+3c74381248cf4d26768d91a5c30e0c38,tuning,Other Complaint,Exchange or Return,Not Stated
+f4eda4d97fa21f60b8c95b433085d2f4,tuning,Poor Quality,No Request,Not Stated
+4b6ef1d41ce53f5304987adf5842578e,tuning,Wrong Item,No Request,Not Stated
+5b9983c12367a47fae641c25ac8877f4,tuning,Good Delivery,No Request,Not Stated
+e1716f3b568b31f585d5c531d45612d7,tuning,Missing Item,Send Missing Item,Not Stated
+6fbe92e0f9d5a728e3fd2be036b5ab05,tuning,Other Complaint,No Request,Not Stated
+f9030dd093087acc37d712775c8797a6,tuning,Damaged or Defective,Exchange or Return,Not Stated
+7256c798273af7d120d1f9e274e914f7,tuning,Late Delivery,No Request,Not Stated
+96a75e828fbc9c621023e65e7e8dd946,tuning,Damaged or Defective,No Request,Not Stated
+3ac0f5a50ede5981b44f30306bb853fb,tuning,Missing Item,Send Missing Item,Not Stated
+fabf6de4b124e6dda46615c09ecd7476,tuning,Good Delivery,No Request,Recommends
+170130a20f16a39581bba39d938d2e25,tuning,Not Received,Get My Order,Not Stated
+9ad25d16fe851c6e868769cec5d2882e,tuning,Missing Item,Send Missing Item,Not Stated
+6a2928ab4a049ae96aef70dd00d5756e,tuning,Good Delivery,No Request,Recommends
+10b26ae59835a2a63aa53e2da4ebefa9,tuning,Other Complaint,No Request,Not Stated
+497463bc831a82dc0db5cdbb85c3a33b,tuning,Missing Item,Send Missing Item,Not Stated
+b2966db1aadf7b21b86cbd1131855a68,tuning,Late Delivery,No Request,Not Stated
+5e4c3ad24632f5a0a597858f3d008967,tuning,Wrong Item,No Request,Not Stated
+b9968318b0149a5239e1b401ffb54ace,tuning,Unclear,No Request,Not Stated
+c262a5f352a22159735734b273a4b888,tuning,Wrong Item,No Request,Not Stated
+64ae8cf0e642cc174881a66391200acc,tuning,Late Delivery,No Request,Not Stated
+50accbb9397edc377aea35d7394a1ca7,tuning,Missing Item,Send Missing Item,Not Stated
+b35945f2f7f01113c25e3029adafc413,tuning,Missing Item,Send Missing Item,Not Stated
+593732bc7133b31a809050a3df77f34c,tuning,Late Delivery,No Request,Not Stated
+0e33201d95dd99ef2fc82d81732957b2,tuning,Poor Quality,No Request,Not Stated
+a69ddc335f989aa05576bc19f8b9a549,tuning,Not Received,Refund or Cancel,Not Stated
+191a21c0a0934fdb7dcd56c6b28a8682,tuning,Damaged or Defective,Exchange or Return,Not Stated
+c334df2de33b1fe163046d893b2cc28d,tuning,Good Product,No Request,Not Stated
+510c373425eabae593ad4cb8953d60f0,tuning,Good Product,No Request,Recommends
+3bc3db2c8da17bdf6b0344b1a2ed7cb8,tuning,Not Received,Get My Order,Not Stated
+6bed34f9ca7da44775aa6a7c00ccbc4f,tuning,Good Delivery,No Request,Recommends
+4fa41cdbfb5a42afeb905dbc0dde893b,tuning,Poor Quality,No Request,Not Stated
+d205a43c0e35aacecbf9e14c272c7d20,tuning,Poor Quality,No Request,Not Stated
+9f94d18d96cdee37300256e7284d7de9,tuning,Poor Quality,No Request,Not Stated
+fc0cb35623426de0611d0d45c4ba4f04,tuning,Not Received,Get My Order,Warns Against
+788d6da30a84d084503d9e25fa8cee57,tuning,Other Complaint,No Request,Not Stated
+96cd7d516765eee5049d171debc21ebd,tuning,Poor Quality,No Request,Not Stated
+614bc59c7d5e038587336616e3198e33,tuning,Missing Item,Send Missing Item,Not Stated
+42ec328ff647d401412f3531462b0b96,tuning,Late Delivery,No Request,Not Stated
+c6e5497dfca3f588f76e2542f686a5f7,tuning,Missing Item,Send Missing Item,Not Stated
+6e15cbf7d3e8a1099a5be2702e863ef1,tuning,Poor Quality,No Request,Not Stated
+c48c006cc34f94c1fb2aa8afd2c1cc9f,tuning,Not Received,Get My Order,Not Stated
+c5a4102c4979beb7f062d7ad384cdac0,tuning,Poor Quality,No Request,Not Stated
+dbe73e59815a2106ffcba61fa14592e9,tuning,Missing Item,Send Missing Item,Not Stated
+04a28263e085d399c97ae49e0b477efa,tuning,Damaged or Defective,Exchange or Return,Not Stated
+da95f8b22acd8e17362c16bf0eb86714,tuning,Poor Quality,No Request,Not Stated
+9c7950262e87089fd79aef7d4e4cd6e0,tuning,Missing Item,Send Missing Item,Not Stated
+d207a9accbfb1677062f22f106463c33,tuning,Good Delivery,No Request,Recommends
+e3a641fa10d7f975e743158d69c10ddd,tuning,Wrong Item,No Request,Not Stated
+82c5ef9af05ba4775bcabac8b9520c3e,tuning,Not Received,Get My Order,Not Stated
+f7521cadeda40e1f36018dcf7d082101,tuning,Damaged or Defective,No Request,Not Stated
+0c734449f0a8246894a537f0d4355dc8,tuning,Other Complaint,No Request,Not Stated
+8976430d1df174a9bce201c4e859d921,tuning,Other Complaint,No Request,Not Stated
+ab85079cf6e3ab3495bdb5dc789f8b63,tuning,Good Delivery,No Request,Not Stated
+1181af08903c7e8cc1cd6cd5df586dd6,tuning,Missing Item,Send Missing Item,Not Stated
+8d68d7bd9cf7a752bf49e61522d69542,tuning,Poor Quality,No Request,Not Stated
+d6b11927bdeea5f5786a486aa301d183,tuning,Not Received,Get My Order,Not Stated
+3d76cc1cc5ebdd45a03c0b51f79d43b1,tuning,Missing Item,Send Missing Item,Not Stated
+583ad689dbd7bd2d996f11aa82865ae5,tuning,Wrong Item,No Request,Not Stated
+4adbb023fd0ab6d84373f8f2f20a9ef5,tuning,Missing Item,Send Missing Item,Not Stated
+34f3cd394e3eb4075ed95224164e017c,tuning,Other Complaint,No Request,Not Stated
+2393507a21cc6be871d9bd669eb0d6d9,tuning,Good Delivery,No Request,Not Stated
+3c3578cbe37cf7af07897091fa676eb4,tuning,Poor Quality,Exchange or Return,Not Stated
+0e903df9d14796df715e2f6cc52e2c1d,tuning,Not Received,Get My Order,Not Stated
+2ef4a11b6e24fdfbb43b92cb5f95edff,tuning,Damaged or Defective,No Request,Not Stated
+ac9e4245e041d3da53604ad5c2e352ef,tuning,Good Delivery,No Request,Not Stated
+9afd8793167c97876e93424de3f01498,tuning,Good Delivery,No Request,Recommends
+cf3c027d09d7b808bb4bd79207ae6df0,tuning,Good Delivery,No Request,Not Stated
+6112465ce26bd647dea31c662d04cbde,tuning,Other Complaint,No Request,Not Stated
+ec73215e59b4de680b8b0c12d593c863,tuning,General Praise,No Request,Not Stated
+4c5d211b472b4169ab861de4517d16a0,tuning,Good Delivery,No Request,Recommends
+3716cd16bc2a97768309209eb4d4c6a7,tuning,Other Complaint,Refund or Cancel,Not Stated
+5ce15ec3d65174e3ebfd1d12ee096fb6,tuning,Missing Item,Send Missing Item,Not Stated
+b9581bf1b646f4fc021b131e1ca4d034,tuning,Damaged or Defective,No Request,Not Stated
+e45f581751e44a52f09b4c1746612e54,tuning,Damaged or Defective,No Request,Not Stated
+f32d7a54ec5a62d53d78a7c812c9eaa8,tuning,Other Complaint,No Request,Not Stated
+d895b69ba0803a2ebe648a624d6e3f08,tuning,Good Delivery,No Request,Not Stated
+b7d04f39e98c5fc85abf2652d719385c,tuning,Not Received,Get My Order,Not Stated
+455a06b2c87c0974656c52d6f315d56e,tuning,Good Delivery,No Request,Not Stated
+a16c048c79d11f82c31fb4fbf407e6cf,tuning,Damaged or Defective,No Request,Not Stated
+b703b9bca2536eca02a03e9f8f00fc47,tuning,Not Received,Get My Order,Not Stated
+e71fd63fd2738764b93f408f39c67ce1,tuning,Not Received,Get My Order,Not Stated
+450b2dfcd82c6f60f6ea30628ebf2945,tuning,General Praise,No Request,Recommends
+b52b4c23e1d9e705c8d31ab607ae9b50,tuning,General Praise,No Request,Not Stated
+8f705decc6b7168523d676183f61b950,tuning,Good Delivery,No Request,Recommends
+670f31d9ca85d0b5430d0dc8f1d843c0,tuning,Not Received,Get My Order,Not Stated
+6ebc232b5e255e922b876735d4cbbb31,tuning,Missing Item,Send Missing Item,Not Stated
+135fc78debb3120eb1b780ff815ada9c,tuning,Other Complaint,No Request,Not Stated
+e49a75711850aedf4206b050286373a1,tuning,Unclear,No Request,Not Stated
+19071fa97256edc89512749be1569e7e,tuning,Wrong Item,No Request,Not Stated
+8e3944fa77034393e3a23b589af8e3ba,tuning,Damaged or Defective,Exchange or Return,Not Stated
+a43bf41cb94b07041262735892521605,tuning,Missing Item,Send Missing Item,Not Stated
+e5b692a00119342b4412cf70919378bd,tuning,Other Complaint,No Request,Not Stated
+0c325ea6925de749e1420be0cf43587c,tuning,Good Delivery,No Request,Not Stated
+4d49d457ad5fc517a2a6f4f9ba232067,tuning,Poor Quality,No Request,Not Stated
+0fdb6f73fab7005c84d4a43d8a93682b,tuning,Unclear,No Request,Not Stated
+b8602ecb5d10f27cd89d0e7b5a8ec2a8,tuning,Missing Item,Send Missing Item,Not Stated
+d87565906f3fd865c7d42113ba3bc703,tuning,Good Product,No Request,Not Stated
+c6bf92017bd40729c135b58b643f64c2,tuning,Good Delivery,No Request,Recommends
+5687858ec96eba8c66c04d8a08ff4e42,tuning,Not Received,Get My Order,Not Stated
+d725a73ed0e99e678f0a6862e3d09539,tuning,General Praise,No Request,Not Stated
+60751e744ac01225d93eb8bd65592ff0,tuning,Good Product,No Request,Recommends
+4a28fe31d1808616ef3925084765c8b3,tuning,Missing Item,Send Missing Item,Not Stated
+e9b51b55b60f8de82106bf9f1470c801,tuning,Good Delivery,No Request,Not Stated
+40c2eb45ee5466b22abb610d218db754,tuning,Not Received,Get My Order,Warns Against
+f352ac1d5c7a30a8108382cdb40facc6,tuning,Poor Quality,No Request,Not Stated
+879a1b657dd0ac822411797d57cfe29f,tuning,Not Received,Get My Order,Not Stated
+bcd3f65a42c31d80afe51626263a8644,tuning,Damaged or Defective,Exchange or Return,Not Stated
+ab2830d9aa052d7aee54359bc3f61d0c,tuning,Good Delivery,No Request,Not Stated
+5fc0077c7ba092d24743a55d05cad3fa,tuning,Damaged or Defective,Exchange or Return,Not Stated
+e8ecb472cb1a0f18c82e2d358f8e2128,tuning,Missing Item,Send Missing Item,Not Stated
+979f8ea562e84d3ed962b250fc08976f,tuning,Late Delivery,No Request,Not Stated
+912806f58b85a8b3b9a57757227c9a36,tuning,Other Complaint,No Request,Not Stated
+32b72e8b9ce039ddb7a5d884d7b4d30b,tuning,Poor Quality,No Request,Not Stated
+1aa78d3a94e9d8054d63fd230c076bf6,tuning,Wrong Item,Exchange or Return,Warns Against
+39e5048b65d0f2dc06e626366773b715,tuning,Good Delivery,No Request,Not Stated
+778101005371670bde7d9138e9203140,tuning,Good Product,No Request,Recommends
+95f5825a4d547b92c4f1824df000084c,tuning,Other Complaint,Refund or Cancel,Not Stated
+b07c9c5d4b4b96db91b933d31bed5248,tuning,Late Delivery,No Request,Not Stated
+d0fcb0e64631dcf3a108b1837a69d9a5,tuning,Damaged or Defective,No Request,Recommends
+f1ec04b3b8679de55776bea7e3ad436f,tuning,Not Received,No Request,Not Stated
+35aade410488cc865a183d6a7fa637eb,tuning,Good Delivery,No Request,Not Stated
+62f30b2a0b0347a3859e2125b6f504ac,tuning,Damaged or Defective,No Request,Not Stated
+47960ca020072a5fa5a8371f0efead69,tuning,Not Received,Get My Order,Not Stated
+9d92d6b679a62c069b6c7d7ecc1a4b90,tuning,Not Received,Get My Order,Not Stated
+d4b4050ad0885ce84603e34ee06201ca,tuning,Good Delivery,No Request,Not Stated
+0735913c4b3a961b5988041799a7543e,tuning,Missing Item,Send Missing Item,Not Stated
+99c68c77790ea4f61df77b5a84cfa80d,tuning,Good Delivery,No Request,Recommends
+bd6ecd69ddc8e3e5d85b46ec59f7b4d6,tuning,General Praise,No Request,Not Stated
+12464d1f4f0401e086966a5333ae812a,tuning,Other Complaint,No Request,Not Stated
+a04b614ebff4852b2d63c655c1588654,tuning,Wrong Item,No Request,Not Stated
+94d343eb93a8da737ff05484f33ea4b9,tuning,Poor Quality,No Request,Not Stated
+3dbc128d5a3af3b8a2560a67f42ff442,tuning,Wrong Item,No Request,Not Stated
+074d6aba62abd52ad27529d3fb746260,tuning,Damaged or Defective,No Request,Not Stated
+35bc36d5460374d96175822d91d79cd1,tuning,Not Received,Get My Order,Not Stated
+66388e4c9a0fc7c863a36fcbabbd2565,tuning,Poor Quality,No Request,Not Stated
+a4cae3a44a6aeebd2b30ccf5cf828d89,tuning,Not Received,Get My Order,Not Stated
+4495f509457db82fbd44608ebbcddca8,tuning,Good Product,No Request,Recommends
+e641c4c52bd0059576b2ed7d7acc2feb,tuning,Late Delivery,No Request,Not Stated
+6c68a23b65de2e78101213c5c3a93cbb,tuning,Other Complaint,No Request,Not Stated
+b78ff92837a4593dbc8ed0e5f7ce3e16,tuning,Poor Quality,No Request,Not Stated
+b6f5d41c260425b5a3d5919bcb1ad8d8,tuning,Missing Item,Send Missing Item,Not Stated
+1bbd797e11dcb66d689e9b52df1784e9,tuning,Damaged or Defective,No Request,Recommends
+a66196d313e431749d0ac48fe827ab1b,tuning,General Praise,No Request,Recommends
+eb7aac057d7c17adb860b770451ae250,tuning,Missing Item,Send Missing Item,Not Stated
+fd628778e4d2c610c8806d7b69b4e749,tuning,Good Product,No Request,Not Stated
+7674897136f94bdf9124c9ea0542b006,tuning,Poor Quality,No Request,Not Stated
+801c9ccd75e8e357c127931aea53345f,tuning,Good Delivery,No Request,Recommends
+3b477558dd43ca0e069be6c79321aa26,tuning,Not Received,Get My Order,Not Stated
+6533a0d9c1703a1ebf0115fb55e01834,tuning,Good Delivery,No Request,Not Stated
+11bc240af3d9e1f77218715480a65b77,tuning,Good Delivery,No Request,Not Stated
+5b564ae719f89063362d24f1729d7ca2,tuning,Good Delivery,No Request,Not Stated
+8361deaa04792e29663dbeace2dad89d,tuning,Wrong Item,No Request,Not Stated
+086d8c0d2740866ee3d4730987640d4c,tuning,General Praise,No Request,Not Stated
+090395e4f947097290d8bde7125fe883,tuning,Late Delivery,No Request,Not Stated
+3e269d8ec37b0e8f74c0aaac57c8b059,tuning,Missing Item,Send Missing Item,Not Stated
+489e65ffa771589cb1326dcc34f310f2,tuning,Poor Quality,No Request,Not Stated
+3be2b1040cee4f1c19a48c57ca3d2640,tuning,Not Received,Get My Order,Not Stated
+a2dbd93b24fc7f52962452e1920d2ec4,tuning,Good Product,No Request,Not Stated
+b23dc118eeff3026e4439226216f5246,tuning,Wrong Item,No Request,Not Stated
+06afc1144eb9f51ef2aa90ec9223c7f4,tuning,Missing Item,Send Missing Item,Not Stated
+217bf2a8e5504add2b381326f7582a24,tuning,Good Product,No Request,Not Stated
+436b06a1d206f46ff8bcf05997df34e0,tuning,Not Received,Get My Order,Warns Against
+99d4cf1fbaf4104549feed3c138f63f7,tuning,Poor Quality,No Request,Not Stated
+3a162137f82297cdaf8349d510549616,tuning,Missing Item,Send Missing Item,Not Stated
+6fcafc7a7cd30fd93d2e40a26a81d5d5,tuning,Poor Quality,Exchange or Return,Not Stated
+8d9512362699ced326d5013acfdc4e49,tuning,General Praise,No Request,Not Stated
+8ac93a8ac692eb2429203b73b7adf7bb,tuning,Wrong Item,Exchange or Return,Not Stated
+2e5b6a33990392a9c796ee57da31a651,tuning,Good Delivery,No Request,Not Stated
+6d37c2777465f819544099f0ec5a6b25,tuning,Good Delivery,No Request,Not Stated
+f20d2065cf43144b10631f85002fe6ca,tuning,Damaged or Defective,No Request,Not Stated
+3d8e9d3181857e64419e3f61f40f9645,tuning,Missing Item,Send Missing Item,Not Stated
+42f4cf7ee7d96f2d2465b6f203e531ba,tuning,Good Product,No Request,Not Stated
+8dae9d1421512248b0b7113ec0d7554a,tuning,Good Delivery,No Request,Not Stated
+2e7ca2344bf0db90bba866fa90409cfd,tuning,Unclear,No Request,Not Stated
+d14704bf551588cc4acea3368cafe62b,tuning,Missing Item,Send Missing Item,Not Stated
+1263bf7619d0024e7a8b211924e1bbe6,tuning,Other Complaint,No Request,Warns Against
+1f6588173be9bf635ac895276a116522,tuning,Not Received,Get My Order,Not Stated
+affd57fb0daa6ba18e47cb9f31c2bc65,tuning,Damaged or Defective,Exchange or Return,Not Stated
+85897c1837af1ba410fee4573c3f16de,tuning,Poor Quality,No Request,Not Stated
+ac8f8a6e0d980aae7905fb9b3480078d,tuning,Poor Quality,No Request,Not Stated
+b467baaa7d5fb3f77eed1cda6438100e,tuning,Missing Item,Send Missing Item,Not Stated
+297a6cbb707aabf7bf2fd71dca333168,tuning,Not Received,Refund or Cancel,Not Stated
+901db8b5147279a8318455a65fcd653e,tuning,Not Received,Get My Order,Not Stated
+f30876b35731a6086a0b5b13cfc503d8,tuning,Not Received,Get My Order,Not Stated
+b027e9d1b5a30853af2663e94f2e8a00,tuning,Wrong Item,Exchange or Return,Not Stated
+6042aab766ef2c352f7b2aae4e1f9290,tuning,Poor Quality,Refund or Cancel,Not Stated
+a542a9cfa2781b4971db13cbb7ac88e2,tuning,Not Received,Get My Order,Not Stated
+12fb2d2b590f7359e3b473456bd1ca87,tuning,Missing Item,Send Missing Item,Not Stated
+3c0a028d6a294443cc9ca066194db51d,tuning,Poor Quality,No Request,Warns Against
+434d158e96bdd6972ad6e6d73ddcfd22,tuning,Good Product,No Request,Not Stated
+5af3995b6e2291d7ce8086db20960dd8,tuning,Damaged or Defective,No Request,Not Stated
+093fb737d1bbfe9d3794b96acf28d546,tuning,General Praise,No Request,Not Stated
+ca757dbebcac3d3bbaa4eb7ea0f699c8,tuning,Poor Quality,No Request,Warns Against
+518180932a657bc87784d978e586649b,tuning,General Praise,No Request,Not Stated
+af42887f85d980291a066176c4d13709,tuning,Late Delivery,No Request,Not Stated
+47c195b6b404c1fa22f04b99a37a0b29,tuning,Not Received,Get My Order,Not Stated
+52984a3dc9ffd08f55fe620d03675067,tuning,Good Delivery,No Request,Recommends
+6f0da4a159750a1e24884ed5b38a1ff4,tuning,Good Delivery,No Request,Not Stated
+2199c1bff4b83c7fbfe37f9f8818326b,tuning,Not Received,Get My Order,Not Stated
+35ba49bc8738a496558fdc62d9303342,tuning,Missing Item,Send Missing Item,Not Stated
+10d9871bed9fb8d0887d3b9022edd1ff,tuning,Wrong Item,No Request,Not Stated
+fb4d41fc71d5a2350b182caae19fbd37,tuning,Good Product,No Request,Not Stated
+8298521946fcd8c9f8b984aad6176694,tuning,Other Complaint,No Request,Not Stated
+9436cfaa861428f70a41ac0a7e91d752,tuning,Good Delivery,No Request,Not Stated
+9781e9a5064f50e5bb4ce028b9f1963b,tuning,Late Delivery,No Request,Not Stated
+e6d47ca86bcbef462feb6a77ce1d21ce,tuning,Not Received,Get My Order,Not Stated
+c04f17066422db45251777ad10f2eef9,tuning,Good Product,No Request,Not Stated
+2850b44a6ac24793c4c0dc86095ff024,tuning,Good Product,No Request,Not Stated
+7a502e545ea55a7ff2a035abd83c6d84,tuning,Damaged or Defective,No Request,Not Stated
+79366f58da7efaf2b4717cb46d852fcd,tuning,Good Product,No Request,Not Stated
+dd53cce9e0ce03ce45f0d42ac4317cd8,tuning,Missing Item,Refund or Cancel,Not Stated
+b4d859fb4b08bfe5535ae5c37e658715,tuning,Not Received,Get My Order,Not Stated
+e8bd6a70539a3b4888a2b8dd053b470d,tuning,Good Product,No Request,Recommends
+c215c19d42062469daa299ba6242b3f4,tuning,Good Delivery,No Request,Not Stated
+79d2ece798690d902556990b5c617be8,tuning,Good Delivery,No Request,Not Stated
+e13713108caa1e5a2604672467aa9d8a,tuning,Not Received,Get My Order,Not Stated
+94fade3ce4aef6f9a24bb31e0ff03edf,tuning,Other Complaint,No Request,Not Stated
+5e4264d346083d24d1dc20b9f656a728,tuning,General Praise,No Request,Recommends
+3115a0ecede1ece608fb651ff9ebbe73,tuning,Wrong Item,No Request,Not Stated
+34797e815a679fdaea88d3aa30dbf46c,tuning,Good Product,No Request,Not Stated
+946cedc17603ad142f7396dbd256993f,tuning,Wrong Item,No Request,Not Stated
+e1e51d84ada825cd2396a682884d7c5c,tuning,Missing Item,Send Missing Item,Not Stated
+f57f638b140f81ca2f2df180747bb46f,tuning,Late Delivery,No Request,Not Stated
+b50e9081ca228b1950dba3678b9e13b8,tuning,Missing Item,Send Missing Item,Not Stated
+8462f0be98b582991e37cc159d74781e,tuning,Damaged or Defective,No Request,Not Stated
+7cebfb16674d9fddd60acfd3f9256cbe,tuning,Other Complaint,Exchange or Return,Not Stated
+16a8ed3100a70b46cf67125e6bb54fa8,tuning,Wrong Item,No Request,Not Stated
+42c146c7d76c003910cda3357aeb754b,tuning,General Praise,No Request,Not Stated
+21a131826faf57cef66a3b3dbd51da36,tuning,Good Delivery,No Request,Not Stated
+ad286e926f0a816e7b604bd0c9db8b1c,tuning,Damaged or Defective,No Request,Not Stated
+1f9624a22a45c44073523bcf6f1c47a2,tuning,Other Complaint,No Request,Not Stated
+d71ddeb3600f197986283a88b7d360ca,tuning,Not Received,Get My Order,Not Stated
+0466015790ddd0ed7a2e65a6ca039c73,tuning,Good Delivery,No Request,Not Stated
+d56e764f8fe72cb1656efbbc36d504d1,tuning,Good Product,No Request,Not Stated
+37171240b533064451dd9e3f15e36c9e,tuning,Damaged or Defective,No Request,Not Stated
+e04f952af9764d87d5a0ac5e7cf48cca,tuning,Good Product,No Request,Recommends
+0bedd120ca5fc643805cd124f8805a86,tuning,Other Complaint,No Request,Not Stated
+dbcb6cca18be698dc8022a2c700f84c0,tuning,Missing Item,Send Missing Item,Not Stated
+d4236cd9c71d25ffcca42552d55db6f3,tuning,Missing Item,Send Missing Item,Not Stated
+7bd04fdb3a54efa83cbf7320b1bb4b6f,tuning,Wrong Item,No Request,Not Stated
+4dea917f3fa605c7d6eff1a97a207768,tuning,Poor Quality,Refund or Cancel,Not Stated
+b388b6a35d4687ab1991c81b09495dbb,tuning,Missing Item,Send Missing Item,Not Stated
+e3e81ec82803ad01f1d0569485ea0b75,tuning,Good Delivery,No Request,Not Stated
+947c4f07e94867a7344550a2b9969c13,tuning,Missing Item,Send Missing Item,Warns Against
+b27b73e4dc66dd3733d11cd49b3474be,tuning,Poor Quality,No Request,Not Stated
+a75f828f8272cec810f1fc3ec8e88964,tuning,Not Received,Get My Order,Not Stated
+3f424138a3ca8909a57b75d4389c91de,tuning,Poor Quality,No Request,Not Stated
+7fbd6e04d496665483ef4525bbd659a0,tuning,Poor Quality,No Request,Not Stated
+1d368a43ab595c909b1be8fa55d9fe9e,tuning,Wrong Item,No Request,Not Stated
+384d96ed56bf3f9dfecc4e2c539111a7,tuning,Not Received,Get My Order,Not Stated
+696d4e01a87ead29fa5f8066ed27d4f1,tuning,Good Delivery,No Request,Not Stated
+42f5954cda381bd032934ee38c453711,tuning,Wrong Item,Exchange or Return,Not Stated
+fc9cb1d496b03a40d603876228b48bff,tuning,Good Delivery,No Request,Recommends
+d71fc3033bc27e81b5a946294eb577dc,tuning,Missing Item,Send Missing Item,Not Stated
+5a909d6376edac123359549cd82341df,tuning,Not Received,Get My Order,Not Stated
+e23ca832ba25d2d20b0ebacdfe401989,tuning,Not Received,Get My Order,Not Stated
+1230f41d95a6fc74a51d388e8b1e8810,tuning,Poor Quality,No Request,Not Stated
+65a4bb74f4811cd08327302955cfc9d9,tuning,Wrong Item,No Request,Not Stated
+c9c861f958460742bade4f8d297e4d6f,tuning,Damaged or Defective,No Request,Not Stated
+5188f7ae18cdf7538841648a7e49bbbf,tuning,Unclear,No Request,Not Stated
+02cb37269f256232b81be588ef056c92,tuning,Not Received,Get My Order,Not Stated
+7fe630fd69c00ef54c9124d78e124256,tuning,Good Product,No Request,Not Stated
+63271c4f926901533f34d374c4126952,tuning,Poor Quality,Exchange or Return,Not Stated
+175f0e4be32fba394c8d7df818ed8425,tuning,Poor Quality,No Request,Not Stated
+347b03aea6fd08c3bd68e2b30a3fe3e3,tuning,Other Complaint,No Request,Not Stated
+a3a7174a10bf6d3da7d4142311829ded,tuning,Missing Item,Send Missing Item,Not Stated
+4266ef14bd1c34c83c3c54ff7ad2f215,tuning,Late Delivery,No Request,Not Stated
+e2a97d88537ca889f9faa4c14d5106c2,tuning,Not Received,Get My Order,Not Stated
+53fa17c349c4b3dcbbadd8aad2eb559b,tuning,Wrong Item,No Request,Not Stated
+761de39b98af23c2f3b771461e2c5e2c,tuning,Poor Quality,No Request,Not Stated
+b8cf03f4a08e3dc7eb2509ef520b20e2,tuning,Missing Item,Send Missing Item,Not Stated
+190e8611451cfad038f032f548f44c12,tuning,General Praise,No Request,Not Stated
+938324ab7faf3c0b99fe286fdda92dd5,tuning,General Praise,No Request,Not Stated
+bda890cf0f7976e4e2af17ed814336fc,tuning,General Praise,No Request,Not Stated
+5260ac84bdd23400bd774a4507093208,tuning,Missing Item,Send Missing Item,Not Stated
+f269e83a82f64baa3de97c2ebf3358f6,tuning,Damaged or Defective,No Request,Not Stated
+3777ae4d0b4a7b62d0fefd2051960312,tuning,Not Received,Get My Order,Not Stated
+fa630bc4aa5f6aa35485ddc68bb56edb,tuning,Good Delivery,No Request,Not Stated
+2703773aea9533b606eed4f16f883e2e,tuning,Not Received,Get My Order,Not Stated
+b5f45148cb552bb72d183e82cf6a36d1,tuning,Good Delivery,No Request,Recommends
+993f3fc78c8cdf418bd5b0f7cfffcaa9,tuning,Poor Quality,No Request,Not Stated
+94d3ee0bc2a0af9d4fa47a4d63616e8d,tuning,General Praise,No Request,Not Stated
+0d6fbe13e1bee14aa67cfcda25ee1781,tuning,Good Delivery,No Request,Not Stated
+bd692242647dcc885acaafe72c34eae0,tuning,Wrong Item,No Request,Not Stated
+06bcb1eee2b6edb6351525274d3246f3,tuning,Damaged or Defective,No Request,Not Stated
+46dba1d22a6ee9cb6200c1cb899f583c,tuning,Late Delivery,No Request,Not Stated
+dd5419332273c31581ae758c74874997,tuning,Not Received,Get My Order,Not Stated
+464324a0ca5b6a5b1448b02f24e588ce,tuning,Missing Item,Send Missing Item,Not Stated
+7830b4558355121b3b0703913ad9d100,tuning,Poor Quality,No Request,Not Stated
+c71cbdb7b9942bb81f17f42771a10f90,tuning,Wrong Item,No Request,Not Stated
+12a5b8020b9000268a9f108bfe97cbe0,tuning,Wrong Item,No Request,Not Stated
+8cb407154874301be08656a7fb09d9d9,tuning,Poor Quality,No Request,Not Stated
+a4714070c2ecaca755290f99b0726878,tuning,Other Complaint,No Request,Not Stated
+a721e26ff7bd0e11f75933623f5eb2d5,tuning,Missing Item,Send Missing Item,Not Stated
+a19a5d98ef17292dcfde648851d16aa5,tuning,Good Product,No Request,Not Stated
+e09363048c9d0c0d860481d999934bb4,tuning,Late Delivery,No Request,Not Stated
+00418a49a685c6bb60633291c3fab17a,tuning,Damaged or Defective,No Request,Not Stated
+7dc2cd8c070cb20ae535d75d107741de,tuning,Good Product,No Request,Recommends
+257006b4652ed6214a889913fec6a5ca,tuning,Other Complaint,Refund or Cancel,Not Stated
+017c9c82265e832840e4209750680e94,tuning,Other Complaint,No Request,Not Stated
+b4623f97ac826702ad476db053f76c84,tuning,Good Product,No Request,Recommends
+8f8bc0535394094e24486da5f27ddc8d,tuning,General Praise,No Request,Not Stated
+cc0a676b66d4a6615ad8125548b44d12,tuning,Poor Quality,No Request,Not Stated
+e35b67f3b9778766f35d9d6e11af1761,tuning,Poor Quality,No Request,Not Stated
+6191c14b9afcc6173831a7275f92c55b,tuning,Good Delivery,No Request,Not Stated
+1d0b0f924b8d43293ce021e875a67eec,tuning,General Praise,No Request,Not Stated
+767ed97fc7b0133058b858a89951972a,tuning,Other Complaint,No Request,Not Stated
+a686da5114d82b27240c406fcb88823a,tuning,Good Delivery,No Request,Not Stated
+155b8d68c3b628276ee63d869db6efa9,tuning,General Praise,No Request,Not Stated
+0e3bb5bc8f2262c9fc302e56de5b7c48,tuning,Not Received,Get My Order,Not Stated
+5cb724be50443da495598c1db35ccfbd,tuning,Good Delivery,No Request,Recommends
+2fc9faf8c6b3ffe951029b8bae263bb6,tuning,Wrong Item,No Request,Not Stated
+0666806082c797ed8410aadc2e08f286,tuning,Good Product,No Request,Not Stated
+2b4b69b119c4446626f617bd54ff3147,tuning,Wrong Item,Refund or Cancel,Not Stated
+e2333353b1155d708cd57467bd7be121,tuning,Poor Quality,No Request,Not Stated
+b8f4980c2ec178504101b730e4e49918,tuning,Good Delivery,No Request,Not Stated
+a799d21b017742b6c8cac13998fd6ee2,tuning,Other Complaint,No Request,Not Stated
+ee4f89a4d2cea2a4910f24c491696af1,tuning,Late Delivery,No Request,Recommends
+ae16a4774354e48d2a9a8c43c685b30d,tuning,Not Received,Refund or Cancel,Not Stated
+cc737f6057a400beb02b2cb82d476eae,tuning,Wrong Item,No Request,Not Stated
+0b4bb296de7b6b5d24103fdd585b1241,tuning,Good Product,No Request,Not Stated
+409e065598ea4a9dba359d894ab0cab9,tuning,Missing Item,Send Missing Item,Not Stated
+b68c27cf94ce13113c69bd86e640c41f,tuning,Good Delivery,No Request,Not Stated
+80ed095971ca276965730f312de98fcf,tuning,Good Product,No Request,Not Stated
+22266e2f8d8084cd2b5d8488164d043a,tuning,Other Complaint,No Request,Not Stated
+75cf3430804707840056df5ab68df403,tuning,Good Delivery,No Request,Not Stated
+bd9629bd5c3db3606ff891c6314be67a,tuning,Poor Quality,No Request,Not Stated
+a82dcbafd23833baa1a6f5328cedf5a2,tuning,Missing Item,Send Missing Item,Not Stated
+2f7b0831a3de1c86dfc528f200d7332e,tuning,Poor Quality,No Request,Not Stated
+8b811ce1136aa62076a39e8b8957dcd5,tuning,Missing Item,Send Missing Item,Recommends
+85ca51954c545536cf77a680afe11969,tuning,Good Delivery,No Request,Not Stated
+d17c532b7b6e2aa56945b55f0757fee4,tuning,Missing Item,Send Missing Item,Not Stated
+98e84c5fef5422dde7fa1927c43adab0,tuning,Not Received,Get My Order,Not Stated
+ebe03df05336a64593a9d06ed6b09db5,tuning,Wrong Item,No Request,Not Stated
+1f32e76e92fc0ebf756639dad26ebaa9,tuning,Poor Quality,No Request,Not Stated
+b04a982d508ac09ea6623617f5748052,tuning,Poor Quality,No Request,Not Stated
+3053d9278ac444ba8fa2ab0d7a4f6547,tuning,Late Delivery,No Request,Not Stated
+28bd33366e2139b089b6a34b70176d15,tuning,Good Delivery,No Request,Not Stated
+32779f6285849a399d09a038397d8e8d,tuning,Good Product,No Request,Not Stated
+b1df53a4660846754f7bf67df104f6de,tuning,Not Received,Get My Order,Not Stated
+6f6b6e537442613468ece6f2df061159,tuning,Missing Item,Send Missing Item,Not Stated
+117f055ca23c0229d5cef27ba164f90d,tuning,Poor Quality,No Request,Not Stated
+4cc95216e51190048472a2baf6fa53ee,tuning,Good Delivery,No Request,Not Stated
+39ae8b6363e0b01a0d2fa87271958af6,tuning,Poor Quality,No Request,Not Stated
+18a5254b4a88faa21f6d9c53abc79924,tuning,Not Received,Get My Order,Not Stated
+0d8fd53f6fe12430bce52454cc326f8e,tuning,Not Received,Get My Order,Not Stated
+3ce5f19b0313072214db579286e3734c,tuning,General Praise,No Request,Not Stated
+ebe76afae9242fc70b0b807b78f17adb,tuning,General Praise,No Request,Not Stated
+e78cb558fcb803bfa9fd0e4325bc94d4,tuning,Good Delivery,No Request,Not Stated
+e356a4ff99aaf426f6f7dc94c846f398,tuning,Not Received,Get My Order,Not Stated
+44a5ad3dfcc50ed80b03ffd522a27cd4,tuning,Missing Item,Send Missing Item,Not Stated
+7b072cb297a1526bf0dcd28d61c6004d,tuning,Late Delivery,No Request,Not Stated
+b23aeca07ccf41934cc0bbdd0f2cc662,tuning,Good Product,No Request,Not Stated
+808ee3e83e953036fd17d57aaa3d6a88,tuning,Good Delivery,No Request,Not Stated
+c9ca2756f9123246e7feabce15ffac4b,tuning,Good Delivery,No Request,Recommends
+11d583b90a9032858521c21a83ae2128,tuning,General Praise,No Request,Not Stated
+3ff3e0241cd468153cd4ab4f3f20a04b,tuning,Poor Quality,No Request,Not Stated
+0e3ec3c17b64c6cc7bc01bba21e7afdf,tuning,Not Received,Get My Order,Not Stated
+9b86b1c24ecef19a6dec20a8750341f9,tuning,Other Complaint,No Request,Not Stated
+a7cb67859df47f610cabbe09d29bbb99,tuning,Poor Quality,No Request,Not Stated
+dc15b9e0016b708d301f392106b5dd8f,tuning,Good Delivery,No Request,Recommends
+157d64d36f001ed71b81dc87e46a0809,tuning,Other Complaint,Refund or Cancel,Not Stated
+f36aa133ca7706c333252a46fc0b36e1,tuning,General Praise,No Request,Not Stated
+f5354051d307a0a1205617cd0f0c1211,tuning,Late Delivery,No Request,Recommends
+a6194f2c90f8905dcf4e5fe2b8c5358b,tuning,Poor Quality,No Request,Not Stated
+0212767fce39149bfc2e12d54be96f65,tuning,Damaged or Defective,Exchange or Return,Not Stated
+5cb4fa11d9f8e1c1dbff3ac693ddcbf5,tuning,Good Product,No Request,Not Stated
+4969de35fd774f0dc8cdb13b069135df,tuning,Missing Item,Send Missing Item,Not Stated
+db0f06a2eb744ec1600b4c90f1df5ded,tuning,Other Complaint,No Request,Not Stated
+7d23dea62e7241762a980fbe316ff0f1,tuning,Wrong Item,Exchange or Return,Not Stated
+3e38a700307fe33c87f3ad4a3e0ebd02,tuning,Not Received,Get My Order,Not Stated
+6f6665c1d76e55561978ccb45bdcafc6,tuning,Other Complaint,No Request,Not Stated
+2b3d870a4d670c91f15668cea4fe3aa5,tuning,Other Complaint,No Request,Not Stated
+09854629eee79bc8d606247198ae822b,tuning,Missing Item,Send Missing Item,Not Stated
+1539c0a503a87cb20a5d11a435149b2a,tuning,Poor Quality,No Request,Not Stated
+8ee8c0426394f8fb52861464aa0b4b40,tuning,Good Delivery,No Request,Recommends
+96ed110f6c91b349ff7ab376c8fa9400,tuning,Other Complaint,No Request,Not Stated
+6b9f14d8f9da9c5626af3b152be03417,tuning,Missing Item,Send Missing Item,Not Stated
+d0b61531bc87dd7b8815c8ce1682ec0c,tuning,Missing Item,Send Missing Item,Not Stated
+1f4e50d812a6a4f1ae815a4aa6435e51,tuning,Unclear,No Request,Not Stated
+0fedd03057d5e595d8f337fc2be6fe25,tuning,General Praise,No Request,Not Stated
+b0aab42458e44a4368d8e548c55f998a,tuning,General Praise,No Request,Not Stated
+b99b5f149263f07c55586983071c466e,tuning,Good Product,No Request,Not Stated
+4f53691b758958dca780dbbe19dad2ab,tuning,Damaged or Defective,No Request,Not Stated
+865aee0fd5873d8a2974df861e2526ef,tuning,Wrong Item,No Request,Not Stated
+64cfbc6d10f3a5091889f0fab6233167,tuning,Damaged or Defective,No Request,Not Stated
+fdc259a28a8f4ba4ea007b10244a8272,tuning,Missing Item,Send Missing Item,Not Stated
+c04166574120428f8692aa072697cebc,tuning,Damaged or Defective,No Request,Not Stated
+c20f5cf8451a562b0fc50dd48fc8d68a,tuning,Damaged or Defective,No Request,Not Stated
+02608b91ec6070ff5fcd4b63dd964232,tuning,Good Product,No Request,Recommends
+aa07fc0f496d65986abc9044683b8800,tuning,Damaged or Defective,Exchange or Return,Not Stated
+0e1ac2cf21f589ee45dc574349228a9c,tuning,Other Complaint,No Request,Not Stated
+5e5530068f0392de72f1683629e5e8db,tuning,Good Delivery,No Request,Not Stated
+dc43b4be2ecaa2252af476b7f87f01a8,tuning,Poor Quality,No Request,Not Stated
+ab8b1138bd32dba20890d59a736b53d2,tuning,Wrong Item,No Request,Not Stated
+2825b66153661bc8d4d8c46d4dca0850,tuning,Good Delivery,No Request,Not Stated
+635b67e7a17b4d236c63d1caa46d23d0,tuning,Damaged or Defective,No Request,Not Stated
+f9b2c72f5d0ba6455790c6e26e4551b4,tuning,Good Delivery,No Request,Not Stated
+867f74e7d9350af5b0a100bb329fe38e,tuning,Good Product,No Request,Not Stated
+afe00f151e2a9c5924b2edb95736c11c,tuning,Missing Item,Send Missing Item,Not Stated
+ac120c30a7e66371f0ff851dfb709eef,tuning,Missing Item,Send Missing Item,Not Stated
+7ea0cd46b9a8fbf664e537374947787c,tuning,Other Complaint,No Request,Warns Against
+52e15aec94584413c0d7a661e4b7b4b2,tuning,Poor Quality,No Request,Not Stated
+4a36f21a19a956cd848e968d56be9b58,tuning,Other Complaint,No Request,Not Stated
+428b4bc63167af6b36e40101b3633dff,tuning,Poor Quality,No Request,Not Stated
+0d3932a3836fab6762836714e0eee9ae,tuning,Late Delivery,No Request,Not Stated
+38ab7ca6747531f5173881e11be23b74,tuning,Not Received,Get My Order,Not Stated
+5f3ce710839dcf62389d5187ece2d4e8,tuning,Missing Item,Send Missing Item,Not Stated
+6ed234c648ccdf0be691d96c9aecbd34,tuning,Poor Quality,No Request,Not Stated
+101a1fdfd16c29a1608a58883902ec1d,tuning,Other Complaint,No Request,Not Stated
+6966b21d5a0ca10f795dc14508c1b7bf,tuning,Not Received,Get My Order,Not Stated
+eaec9353fdfdae46bfe3cd8dac18b0c8,tuning,General Praise,No Request,Not Stated
+db5fdbee9ab29d55f24c329246e6fe51,tuning,Missing Item,Send Missing Item,Not Stated
+86c1a1c5de6b99e0aed1e7f053862ff9,tuning,Good Product,No Request,Recommends
+59093e9d4ab91f46ff314e966e4268c1,tuning,Not Received,Get My Order,Not Stated
+2a706489eee816fe6f5bfe2298c51840,tuning,Good Delivery,No Request,Not Stated
+13cef9e0a4505f2d911e9c4465b5eb22,tuning,Poor Quality,No Request,Not Stated
+6c903ab037ef7aebdda6d9a9aa9d6851,tuning,Missing Item,Send Missing Item,Not Stated
+e2d728d25671b9cc26c08107fad09654,tuning,Good Product,No Request,Not Stated
+da0f19a3cdfb165aec35e395bf5406ea,tuning,Missing Item,Send Missing Item,Not Stated
+aff7b4ae67c914f9555ed558c34e9a81,tuning,Damaged or Defective,No Request,Not Stated
+7d49a1c0abbfb267942abc717ed81422,tuning,Other Complaint,No Request,Not Stated
+49bf06962eeb0701f8757f0a7d6d74d1,tuning,Other Complaint,Refund or Cancel,Not Stated
+3e851df052741b8294183d372f0bf1a2,tuning,Missing Item,Send Missing Item,Not Stated
+e8aa7100127932a65507b2cb5ffdd901,tuning,Damaged or Defective,No Request,Not Stated
+ddf7e19dc4d5ff4be22e808142f35e5d,tuning,Late Delivery,No Request,Not Stated
+09a5c8d751662bfb96c5a3307619cb36,tuning,Missing Item,Send Missing Item,Not Stated
+899cdd988dd7bab43d5ed87329a96dd2,tuning,Poor Quality,No Request,Not Stated
+914668db9e34e3393a12dae7b3253fb8,tuning,Good Delivery,No Request,Recommends
+cd6cdd3e527f46113dcab23d5f27c0fe,tuning,Missing Item,Send Missing Item,Not Stated
+ceed776cef69730e986a45c5051fad62,tuning,Good Delivery,No Request,Not Stated
+442a41b00a8a8bda35511fdf1eb65cc5,tuning,Not Received,Get My Order,Not Stated
+39a70e9e9b729b11dee34ac12478597f,tuning,Unclear,No Request,Not Stated
+84723155dd76b3421923b038f617954a,tuning,General Praise,No Request,Not Stated
+67713bd0ca39cfc934fcec04d0fa476a,tuning,General Praise,No Request,Not Stated
+b096b46ef5b2eababa4ceafb529f4881,tuning,Late Delivery,No Request,Not Stated
+24c78c3d4dc744978c9e4e077d3caf8e,tuning,Damaged or Defective,Exchange or Return,Not Stated
+4918be3d76a4285405505a705b49d8c8,tuning,Good Delivery,No Request,Not Stated
+368df49737936bddc9d47a700a1920b9,tuning,Poor Quality,No Request,Not Stated
+c94ac7d021bb9260946da4c7b153366d,tuning,Poor Quality,No Request,Not Stated
+c3aa096e341a72813ecfb834df16b91e,tuning,Unclear,No Request,Not Stated
+912a714073cf7bcaa2673fce2ec99d6f,tuning,Missing Item,Send Missing Item,Not Stated
+fb975e889b11a08705d3b2734b626916,tuning,Late Delivery,No Request,Not Stated
+02546acbfd2949a1f63c44ad04978ea1,tuning,General Praise,No Request,Not Stated
+d25cff887d30200ad3668bc69804a495,tuning,Missing Item,Send Missing Item,Not Stated
+14b4ad3f2983687b458e0118ab3c1d5c,tuning,Late Delivery,No Request,Not Stated
+029c545413b10a6bd7540401f6eef0a3,tuning,Damaged or Defective,No Request,Not Stated
+ad3a34aa245c0c0a12989188dfa354e0,tuning,Late Delivery,No Request,Not Stated
+a849dc1b351c9075b4d4b00c45375016,tuning,General Praise,No Request,Not Stated
+1a5d21f44c73693b9930d0ca33a9d0b1,tuning,Missing Item,Send Missing Item,Not Stated
+7e61f390f3e0aa3b112e56091d2b9ee3,tuning,Other Complaint,Refund or Cancel,Not Stated
+2a4b7ff75e8b04e29d4111f8dac8abcd,tuning,Not Received,Get My Order,Not Stated
+6c8c2eaa3f73e88dd6dec1b8e00648e3,tuning,Missing Item,Send Missing Item,Not Stated
+2d48a0bfbce1c7340ddc2571ed138bd5,tuning,Good Delivery,No Request,Not Stated
+0bf736fd0fd5169d60de3699fcbcf986,tuning,Not Received,Get My Order,Not Stated
+a12313a4de4327d266a444688c8e8add,tuning,Good Delivery,No Request,Not Stated
+a2965e40614fbfc509118f7dfa1ce6e9,tuning,Other Complaint,No Request,Not Stated
+d2963c58df9137ef973abf2f3a8c634f,tuning,Other Complaint,No Request,Not Stated
+0f6c56738e9a7a30c78b735a231d3f56,tuning,Missing Item,Send Missing Item,Not Stated
+2cadf7b6bdc085bb4a8a3a32a40e344b,tuning,Good Delivery,No Request,Recommends
+e7ffbd51295367d5f8a78ba036ac2b49,tuning,Other Complaint,No Request,Not Stated
+0f29bafaaa77f4548165215b66bd97e4,tuning,Late Delivery,No Request,Not Stated
+99cba2721b39974a1f5045162748e2fd,tuning,Poor Quality,No Request,Not Stated
+dc8e3dc6a8e29fdc96bb539516a4a175,tuning,Damaged or Defective,No Request,Not Stated
+7ca7bb0f6b6d3ff38dbb91aec21a0e62,tuning,Unclear,No Request,Not Stated
+c22f4f00d48f26a217d8f07c7653b588,tuning,Good Product,No Request,Recommends
+733fd3fbb07ad971f1570aa18efe747a,tuning,Poor Quality,No Request,Not Stated
+dc17587e6349f0e37fabd902991359f4,tuning,Good Product,No Request,Not Stated
+8a9424899aac432d80d8e580932b5ee9,tuning,Good Product,No Request,Not Stated
+41b39e8a2374f3afc0e36d2bbc2de799,tuning,Not Received,Refund or Cancel,Not Stated
+3a53c89c1526bec25191f47b5ab57df6,tuning,Damaged or Defective,No Request,Not Stated
+3a842b225282ff435d63bba66a7ca5e8,tuning,Poor Quality,No Request,Not Stated
+e94fb29b3ede8e72edace56b9ba5f8b5,tuning,Good Delivery,No Request,Not Stated
+45c00baf33a1d544fb774dc8dac7e09b,tuning,Missing Item,Send Missing Item,Not Stated
+f6c07510a39cbc557247e18f069d38a3,tuning,Damaged or Defective,No Request,Not Stated
+52c1dd5de2f994e2979bb421330763ad,tuning,Not Received,Get My Order,Not Stated
+d8c441318d48082352e8592142db807c,tuning,Not Received,Get My Order,Not Stated
+440fd902b617080eeb9463a65ffae07a,tuning,Wrong Item,Refund or Cancel,Not Stated
+276e586682c7afb8f69a92fb276dc884,tuning,Wrong Item,No Request,Not Stated
+2bb6b9ebbb0ae5423d46be8e62e09538,fresh,Missing Item,Send Missing Item,Not Stated
+10247742e08ee32225ec4da5725ead48,fresh,Poor Quality,No Request,Warns Against
+8dbdb81783a3c754dc9441826510a36a,fresh,Other Complaint,No Request,Not Stated
+3aeb3d4e53be38746876f1f83d3726c2,fresh,Good Delivery,No Request,Not Stated
+447e8aceeed0daf26dc6c021e72b73ea,fresh,Poor Quality,No Request,Not Stated
+93274b931b5771bd02154c9b716168ba,fresh,Late Delivery,No Request,Not Stated
+eec18cec4f5f09fbfb40786402695c0c,fresh,General Praise,No Request,Not Stated
+c0abe2d7400d2241004b893449bd4430,fresh,Good Product,No Request,Recommends
+7affac81820aaf2175139fb5e1f2b4c0,fresh,Missing Item,Send Missing Item,Not Stated
+009838529bb913846ab6670d22865381,fresh,Damaged or Defective,Exchange or Return,Not Stated
+14984dd96b9f40cfe572b31c79247c76,fresh,Missing Item,Send Missing Item,Not Stated
+6d4fbffb6862725cc8485066b8aca192,fresh,Damaged or Defective,Refund or Cancel,Not Stated
+4340cfd191c9dc16061684e4575fb151,fresh,Good Delivery,No Request,Recommends
+8f7f9e270f90486a44484ad392317a7c,fresh,Other Complaint,Exchange or Return,Not Stated
+952241c48f34d58c23ca57964d413834,fresh,Damaged or Defective,No Request,Warns Against
+7c2aefdd602f9df2ae6eb835d3973974,fresh,Wrong Item,No Request,Not Stated
+e54709b9ea953fc92e1964e0772eecae,fresh,Not Received,Get My Order,Not Stated
+387782f617545adccce38a442b1fbcb9,fresh,Late Delivery,No Request,Not Stated
+4122d084b6a345866be978647c68acd2,fresh,Not Received,Get My Order,Not Stated
+4ed3b57567c08a15c71665d759230b6f,fresh,Poor Quality,No Request,Not Stated
+2227760b50f899205ac9d202e3d9d981,fresh,Not Received,Get My Order,Not Stated
+eed14d209dc537c9d99afb938efb2c0e,fresh,Good Product,No Request,Not Stated
+fa2ea4b6e84c1c0fc4f3a6d468c55183,fresh,Good Product,No Request,Not Stated
+47e488415ce9fda6fee06ab849f35ec0,fresh,Damaged or Defective,No Request,Not Stated
+4ce0d39282d4d45834a51b1ca7fbb311,fresh,Poor Quality,No Request,Not Stated
+6bf87f333bb4c71abe25df3afa79b3dd,fresh,Good Delivery,No Request,Not Stated
+6e9afd04e254b0327d16cc95cfe3270c,fresh,Not Received,Get My Order,Not Stated
+86795953649e4ff4f2edada496f38e6c,fresh,Missing Item,Send Missing Item,Not Stated
+ea698ec8b5263e156c2f1ce2e36823c8,fresh,Other Complaint,No Request,Not Stated
+cd302cb2dc6786acab6add1e4867c38d,fresh,Not Received,Get My Order,Not Stated
+7da502f694a6d35d21b05492a9a315c6,fresh,Good Delivery,No Request,Not Stated
+dc37184f657b0a29cc075bb4b6adffad,fresh,Poor Quality,No Request,Not Stated
+3eec01b486a4d08de50a38ef2fb87b79,fresh,Not Received,Get My Order,Not Stated
+0b01066982af6f2681ea9b0169f0d987,fresh,Not Received,Get My Order,Not Stated
+df87f618719ef397d4681011b2e2e934,fresh,Good Delivery,No Request,Recommends
+6e1199a328a9d52a7f04542ee9092ff1,fresh,Good Product,No Request,Not Stated
+415029216b664ca8671c17b0be718a0e,fresh,Poor Quality,No Request,Not Stated
+f024323e3c3e4f505cd695bc87a9bee9,fresh,Poor Quality,No Request,Not Stated
+bf6ae1909b2e970bb1c4f1119b324b64,fresh,Late Delivery,No Request,Not Stated
+e6fd9f0475405c18cd73f21ec473814a,fresh,Not Received,Get My Order,Not Stated
+75e8ba833b15ee5846461b03ca462ccd,fresh,Poor Quality,No Request,Not Stated
+3e973e154fa0787c8f507fc0929c96a1,fresh,Damaged or Defective,No Request,Not Stated
+72cc323f3c9599bd8a9b0da165a18094,fresh,Good Product,No Request,Not Stated
+e02d1acde68fc554aee0e2913c3179d0,fresh,General Praise,No Request,Not Stated
+2027c60e9786b0dbc84f5849a80976d8,fresh,Other Complaint,No Request,Not Stated
+a8da750ead7290b859a6b05d62c9522f,fresh,Other Complaint,No Request,Not Stated
+accc1fd1e3c84881e0a9b27f8b611386,fresh,Missing Item,Exchange or Return,Not Stated
+20c2a60238ac437bd325af95c7148e06,fresh,Not Received,Get My Order,Not Stated
+a9eec2aaf2814129ba011047ae8484b6,fresh,Late Delivery,No Request,Not Stated
+d85553b6a0d18ab73d361def4c79d08f,fresh,General Praise,No Request,Recommends
+9262aac73cb6b5fc9e1470cc0caeebfd,fresh,Late Delivery,No Request,Not Stated
+e616d46210bb3e58e38c5422a895f39b,fresh,Poor Quality,No Request,Not Stated
+47337df7ad68b2516542cd62e78cec3d,fresh,Not Received,Get My Order,Not Stated
+eae46740151daff6420b7acc4a9348f9,fresh,Good Delivery,No Request,Not Stated
+c5b977015b27b1b086bebf07bd454df6,fresh,Not Received,Get My Order,Not Stated
+8a6b619c3aff55f02ec3cabe6d746ce8,fresh,Missing Item,Send Missing Item,Not Stated
+f724ab745f332c12bb5b6019127ee2ff,fresh,Good Delivery,No Request,Not Stated
+32f0d08563a05bd541da24218934fdab,fresh,Missing Item,Send Missing Item,Not Stated
+c50ed2bf9927ae7e870560f6fb8894ed,fresh,Wrong Item,No Request,Not Stated
+03c6fd082fce47bdd5e0dc1f81a9626f,fresh,Damaged or Defective,No Request,Not Stated
+f50b9192b9705d537f9593b595da132f,fresh,Not Received,Get My Order,Not Stated
+b0f282feab66596e7100f9baded8b54f,fresh,Not Received,Get My Order,Not Stated
+5f0b8b7a4106112072d89904b2d237e1,fresh,Not Received,Get My Order,Not Stated
+af99e2024c32e91db8bd36c7508ba102,fresh,Wrong Item,Exchange or Return,Not Stated
+298ee4d77c0352fc41f432254afdf1d3,fresh,Good Delivery,No Request,Not Stated
+405894653b2f151f3eb662b80f9b8a92,fresh,Missing Item,Send Missing Item,Not Stated
+ad950ca26cf8bcb793630d2d8652a562,fresh,Not Received,Get My Order,Not Stated
+efb61fe94b0b5ebe0926dcf8228e29a4,fresh,Not Received,Get My Order,Not Stated
+64766c48d0be21c815096ba7bac96ed5,fresh,Missing Item,Send Missing Item,Not Stated
+20887fa4e0df7ed8c8d252ec5e9d4551,fresh,Wrong Item,No Request,Warns Against
+6cbb7541cec244760660574cd04791c8,fresh,Missing Item,Send Missing Item,Not Stated
+57638520434d4c12b81d532ad9bf2f1f,fresh,Missing Item,Send Missing Item,Not Stated
+15847be2cbb3423e9344e53b040ef2a6,fresh,Poor Quality,No Request,Not Stated
+5f2b11a0394b442df7e5f4419d5f9f2c,fresh,Late Delivery,No Request,Not Stated
+92dae1db0e45a5e5b08be2406e81eea3,fresh,Missing Item,Send Missing Item,Not Stated
+86c94a0d5411b58234ceb4ddda0ee6c1,fresh,General Praise,No Request,Recommends
+6c145f7b5ab27b741ba7b277df44237e,fresh,Good Delivery,No Request,Not Stated
+be0d2b44b80b01ebe58d57028bc5bcd6,fresh,General Praise,No Request,Not Stated
+bdabc74894435691ce6c9987a61b3d55,fresh,Good Product,No Request,Not Stated
+127b492558d1b28fa8859e45539a981f,fresh,Good Product,No Request,Not Stated
+c8a39e88e6ff246e21f6fc93c50a2e88,fresh,Other Complaint,No Request,Not Stated
+dfac3f1dc24186a8287f0a64c7b9f2a8,fresh,Poor Quality,No Request,Not Stated
+655a5b69bafd871b61130f67836142ae,fresh,Damaged or Defective,No Request,Not Stated
+69440e68212a53617dbaa0e9a1319946,fresh,Missing Item,Send Missing Item,Not Stated
+9a644b0665b05efe4a2f28604a10df23,fresh,Wrong Item,Refund or Cancel,Not Stated
+51cab0235fdd0e37f744024696d8e66a,fresh,Poor Quality,No Request,Not Stated
+ed1b9f2005c0898488e8f36dce4078fb,fresh,Good Delivery,No Request,Recommends
+a3316b63c1f065d129b524f658cce198,fresh,Late Delivery,No Request,Recommends
+2d5eba84336d0f61b5cc25228d21b8ee,fresh,Poor Quality,No Request,Not Stated
+b5796047f40aa1f6a7b80f8a8e35fcbf,fresh,Wrong Item,No Request,Not Stated
+09aea357bd7fde763e2358cc9e413513,fresh,Good Delivery,No Request,Not Stated
+782aa8c8856a043fdd997f8b869fe76c,fresh,Not Received,Get My Order,Not Stated
+11a712e608d2c5d35b89246489db966d,fresh,Damaged or Defective,No Request,Not Stated
+3c16692a1dd481962d06a7f55598d8c1,fresh,General Praise,No Request,Recommends
+ca3462ab47c1f63763b386ff9376cc1a,fresh,Poor Quality,No Request,Not Stated
+b048658d074ad2c4863ea7021ddfe990,fresh,Poor Quality,No Request,Not Stated
+b4e517beb22f957e76469c4b7eed9f8b,fresh,Good Product,No Request,Not Stated
+687c2552711e443577a0960e9dd5cb4d,fresh,Good Delivery,No Request,Not Stated
+4a742fa7344845af73696d98a380f430,fresh,Missing Item,Send Missing Item,Not Stated
+44fb50923bb950b4aac437b0e7e0e3c4,fresh,General Praise,No Request,Not Stated
+842b6e7534c63c7956d72bb3f64bbecd,fresh,Other Complaint,No Request,Not Stated
+dcb56bf601ec6f24940b3b1ab0aa5e2e,fresh,Late Delivery,No Request,Not Stated
+93dbcae5a986d0f7103a0bc2929e7f18,fresh,Damaged or Defective,Exchange or Return,Not Stated
+67d51f83fcd035393f57e00d584498fa,fresh,Unclear,No Request,Not Stated
+145e7e121b7c0b2f078a133b98872f25,fresh,Good Delivery,No Request,Not Stated
+ed8057e84e86b05fc9bf67d7c6657881,fresh,Wrong Item,Refund or Cancel,Not Stated
+f00f18b889a2223a359c04fb790de5c9,fresh,Poor Quality,No Request,Not Stated
+f562fcbc87b8916bfaad4dc4a8db933c,fresh,Other Complaint,No Request,Not Stated
+d70e8cbc1daa0295b64e9d465b8835a5,fresh,Good Delivery,No Request,Recommends
+2373908388bcaa9a225c34e33d9e9f0d,fresh,Good Product,No Request,Recommends
+525649cfb87baa1b132df49d8297901a,fresh,Poor Quality,No Request,Not Stated
+8c9e6ed4aa9e011a36594abdd88d96cf,fresh,Not Received,Get My Order,Not Stated
+9916e82812289e085948ecfceaecfd28,fresh,General Praise,No Request,Recommends
+bfce66de4bbac659ab1d0763b8796a58,fresh,Missing Item,Send Missing Item,Not Stated
+48d892b7a89ca7f4d0b1dd13d3d053fc,fresh,General Praise,No Request,Recommends
+ad1e6579c0a8fffc5d8fe3f60fec72f5,fresh,Good Product,No Request,Not Stated
+800e1eb8758f73d800f1a4c6fbad186b,fresh,Missing Item,Send Missing Item,Not Stated
+f2125ad278ab03d4779ded7001337ee1,fresh,Other Complaint,Refund or Cancel,Not Stated
+427ab04bb9a88ee00929a510651d77c2,fresh,Missing Item,Send Missing Item,Not Stated
+c8b1f5c6c2a11855f32ba79cd9e19d1e,fresh,Good Delivery,No Request,Not Stated
+5bd39e6a06371941eb585cbe79b41efc,fresh,Wrong Item,No Request,Not Stated
+85290a706bc1eb761cf962df269cd1bb,fresh,Not Received,Get My Order,Warns Against
+5487a8ac1699754d975f853ce8bb9321,fresh,Damaged or Defective,No Request,Not Stated
+d83f19fa5fce346e31c60b35257f4329,fresh,Missing Item,Send Missing Item,Not Stated
+e219372f6da65b22dd2e19af454261bb,fresh,Not Received,Get My Order,Not Stated
+0dc561ba424a8d639e1d4d7840c530c0,fresh,Good Product,No Request,Not Stated
+ccce59b16257bf1384f3cd838824ac18,fresh,Other Complaint,No Request,Not Stated
+691548a8f95ca2e83c1ffa5df7140739,fresh,Good Product,No Request,Recommends
+69c57a5417fc7d21a4eefc51ccb864c0,fresh,Wrong Item,Exchange or Return,Not Stated
+3dcd6dc6516ed823141649f1fee54303,fresh,Other Complaint,Refund or Cancel,Not Stated
+dd42374a06906225a225f1e6edfed9b0,fresh,Missing Item,Send Missing Item,Not Stated
+c2734bdbfb8421d4b553df66c3f60d8e,fresh,Good Delivery,No Request,Not Stated
+2008d42068c636c1f2dfc2679457e8c9,fresh,Poor Quality,No Request,Not Stated
+76fe90b7376fab4bbce87be140c970f1,fresh,Missing Item,Send Missing Item,Not Stated
+9d1f77072af56fc8c0390f8e6f055a9b,fresh,Damaged or Defective,No Request,Not Stated
+ff3a45ee744a7c1f8096d2e72c1a23e4,fresh,Good Delivery,No Request,Not Stated
+a316eee6dacbc0393c28dff3568a67ee,fresh,Not Received,Get My Order,Not Stated
+db0739bf37fcce80c6016745316101dd,fresh,Late Delivery,No Request,Not Stated
+39f0fe1c2222cc91a2c126338ffd0a77,fresh,Wrong Item,No Request,Not Stated
+9936b936a209fc553fd0d3790ea06978,fresh,Good Delivery,No Request,Not Stated
+1e023f96b2ab8ba32db4efacb8df5249,fresh,General Praise,No Request,Not Stated
+0510f632b86f01064ebbde67deb63bb5,fresh,Good Product,No Request,Not Stated
+de4958b5bf2da2859150af8192c3a3d0,fresh,Not Received,Get My Order,Not Stated
+65dcb85abbb41e3ece2afabaacad1d2d,fresh,Wrong Item,No Request,Not Stated
+cc8412c7495b3d013e638dae26f04c9a,fresh,Damaged or Defective,No Request,Not Stated
+1b93c74fca59a2ccbd51e3fdcb15d36a,fresh,Damaged or Defective,Exchange or Return,Not Stated
+59b3620bcd4c286333b2db46533afe81,fresh,Good Delivery,No Request,Not Stated
+fb05a4b251a54957ff9a86d515f98289,fresh,Late Delivery,No Request,Not Stated
+02218eb2a33847087a46d34397835b2a,fresh,Missing Item,Send Missing Item,Not Stated
+58065f9a7440bface5400a5cf953ff93,fresh,General Praise,No Request,Not Stated
+d2d9a9f4efeff626820a90df02843879,fresh,Wrong Item,Refund or Cancel,Not Stated
+115faf732ae2a6adbc96dc35069621e5,fresh,Poor Quality,No Request,Not Stated
+ef389a7e5f6a3789e5db7366d2805c4a,fresh,Missing Item,Refund or Cancel,Not Stated
+7349428ccc1c563f452b351a461aeb09,fresh,Missing Item,Send Missing Item,Not Stated
+9c5946cb456fcbf4dedc85d24f5d8703,fresh,Poor Quality,No Request,Not Stated
+202c632ebb14ebfabad48f43c9a9f166,fresh,Good Delivery,No Request,Recommends
+22d42b325ae456cfe6082ba585a187eb,fresh,Good Product,No Request,Not Stated
+9386d40609a844441d3fc71a2d763aeb,fresh,Missing Item,Send Missing Item,Not Stated
+0d4705a6e6fc84a31808604039a41807,fresh,Wrong Item,Exchange or Return,Not Stated
+210d1686d116f7589a06e12974814bba,fresh,Other Complaint,No Request,Not Stated
+f32423da322088b5d4bb9b249496f84b,fresh,Good Product,No Request,Not Stated
+32006bb319deb6aa1c96bc8194382f2e,fresh,Wrong Item,Refund or Cancel,Not Stated
+e227bbccb113df7570b250faab62f29b,fresh,Good Delivery,No Request,Not Stated
+35dbb412511cc6e271f4d44dc8195292,fresh,Good Delivery,No Request,Recommends
+7645406942825a748f5db38c177b0a5e,fresh,Other Complaint,No Request,Not Stated
+23233c7048bb0dcf2c4f0554a258fd82,fresh,Good Delivery,No Request,Not Stated
+2cacbc4da6d979f44adb568674fe8763,fresh,Other Complaint,Exchange or Return,Not Stated
+163e2a2f67fd2f40ae55054e8e212678,fresh,Good Delivery,No Request,Recommends
+cda286fbc87f2e1358e2804b1d77ca0f,fresh,Wrong Item,Exchange or Return,Not Stated
+dd9aa4781edd47b13197cd4745fa846b,fresh,Poor Quality,No Request,Not Stated
+d08fd4a6faa8ded70a6af3f2d51eba19,fresh,General Praise,No Request,Recommends
+8a30a7cb26760b8664fd07de75bba294,fresh,General Praise,No Request,Not Stated
+434b90dea540070a2a53a26185a29552,fresh,Poor Quality,No Request,Recommends
+c279543d72807dc9b91e39e5d87b5493,fresh,Poor Quality,No Request,Not Stated
+82cefc0ed05913e6d19b9d6283dbf9cf,fresh,Good Delivery,No Request,Not Stated
+0fdc6ce12cb319cb9c173af525080d3f,fresh,Other Complaint,No Request,Not Stated
+1a3875a70aed30f04c73624a486bceb7,fresh,General Praise,No Request,Not Stated
+dc12f9e8414131e62897902a78e0286e,fresh,Poor Quality,No Request,Not Stated
+d2c1f29355ffc2e07756f267aa965c28,fresh,General Praise,No Request,Not Stated
+58d9d5cd92518cf1b61072e5edfd768d,fresh,Not Received,Get My Order,Not Stated
+d0269d8e6e340202e519f59cefeb094d,fresh,Not Received,Get My Order,Not Stated
+8a2e7843f87846d9318900e87497574e,fresh,Not Received,Get My Order,Not Stated
+0e926641c3c3ebe6c8829d1d69512cce,fresh,Wrong Item,No Request,Not Stated
+290ddcae91adc1a252875ba0b4d079b6,fresh,Good Product,No Request,Not Stated
+3a9e44b449e2ec9986a329724bc824eb,fresh,Not Received,Get My Order,Not Stated
+8394de68d323384a331279fd8a60462e,fresh,Not Received,Get My Order,Not Stated
+9a7d7672806f5cfd6bc9cbd5a060806f,fresh,Not Received,Get My Order,Not Stated
+2c743fa9aec96b772983e9ab98eda2b2,fresh,Good Delivery,No Request,Recommends
+f785d080775c235e41c1bd3326841a93,fresh,Damaged or Defective,No Request,Not Stated
+aa2dc936dd126536c8f2eb4dbaf37333,fresh,Missing Item,Send Missing Item,Not Stated
+bfd6463a3d508931213215b96d69f5b7,fresh,Late Delivery,No Request,Not Stated
+69379af9891c9ba98d3262eb100ea809,fresh,Not Received,Get My Order,Not Stated
+3a73856e2f2c866a815c475a95832765,fresh,General Praise,No Request,Not Stated
+501ce7b81b23f0c4009057c589c08023,fresh,Good Delivery,No Request,Not Stated
+a2a7a8c26f134471a22568ddf011e175,fresh,Damaged or Defective,No Request,Not Stated
+156d8a00b4b8bb9ef74ca1e450035eb8,fresh,Good Delivery,No Request,Not Stated
+4b4d5464625e478996dffcd761c4b9a2,fresh,Good Delivery,No Request,Not Stated
+ee332cda25c408ccf3ac1fd87e351b54,fresh,Late Delivery,No Request,Not Stated
+81c0952b750d74fa259592bdb837e42d,fresh,General Praise,No Request,Not Stated
+1f4994f63a494cae176662935b4a8342,fresh,Not Received,Get My Order,Not Stated
+cc49d89baa138480d6ec7ff7f7a88499,fresh,Not Received,Get My Order,Not Stated
+295d49e8efc4fcc47de84a52d74d37a3,fresh,Poor Quality,No Request,Not Stated
+e5ac2ec6985bd8401bc382345e4266b3,fresh,Poor Quality,No Request,Not Stated
+b0d9e11d4daffb6828bd2ca9ea78d916,fresh,Poor Quality,No Request,Not Stated
+0648c919c26e4ed9eae8879a4c17796e,fresh,Good Delivery,No Request,Recommends
+fe58b25c8ebdc65c3d4cb34070bf9e5d,fresh,Other Complaint,No Request,Not Stated
+566fe59dc8f089f27c0e739a3891581a,fresh,Damaged or Defective,No Request,Not Stated
+1fc25ccd3bfe7f95431a9320df40e789,fresh,Wrong Item,No Request,Not Stated
+181f8cdc95994be0cdebf5aa7aecb2b6,fresh,Other Complaint,Refund or Cancel,Not Stated
+674e1f5ca0441058cc7fa110cb4f49eb,fresh,Not Received,Get My Order,Not Stated
+d5e9734f54e05a41246389d38b732a51,fresh,Good Delivery,No Request,Recommends
+825983820e200102c888befb401e0803,fresh,Other Complaint,No Request,Not Stated
+d24d442123cc3d36a0be0d75bf90689b,fresh,Good Delivery,No Request,Not Stated
+8a4f049e93b07babc87ccf981d7cdd94,fresh,Poor Quality,No Request,Not Stated
+07d395244b58ce72bbecdafbb1b60ace,fresh,Wrong Item,No Request,Not Stated
+4190ab61a7fced69f3ee84d1da1120cc,fresh,Not Received,Get My Order,Not Stated
+1e7e7546d7c254379fcbf4d36cc18589,fresh,Damaged or Defective,No Request,Not Stated
+5bb5e53b117f231e116d1ff1f530c8ce,fresh,Good Delivery,No Request,Not Stated
+92cd4be4e992be4ab03304531ce6c5f9,fresh,Other Complaint,No Request,Not Stated
+43e22b919baf176fe28fb243217cc90c,fresh,Damaged or Defective,No Request,Not Stated
+ac27daef675b553c0c33385c9e32b7a1,fresh,Good Delivery,No Request,Recommends
+d6cb7abec3164d194483906f3702748a,fresh,Late Delivery,No Request,Not Stated
+dda0996054bec18cafa1ede0d62dd3cb,fresh,Not Received,Get My Order,Not Stated
+bc36a6d118d0b05ade471f42c007f030,fresh,Not Received,Get My Order,Not Stated
+7a278d560ec8ffedc0f4e11836858a6f,fresh,Not Received,Get My Order,Not Stated
+adb029a9e8ea33a3451d05c43f495905,fresh,Good Delivery,No Request,Not Stated
+9110751e359ba8d080caf6eaa34e7e8c,fresh,Missing Item,Send Missing Item,Not Stated
+fb469bc8a14b598d891a004c34546078,fresh,Wrong Item,No Request,Warns Against
+6a843358bc668f6e6b3c4b13de5e1b33,fresh,General Praise,No Request,Not Stated
+e1a9a4e68f9e918e0b27952d64dc51f8,fresh,Damaged or Defective,No Request,Not Stated
+b6f5abd372e047f666f90ef9456c4eb4,fresh,Good Delivery,No Request,Recommends
+22e36c3e04ec75fdbe5ba6540fe0e649,fresh,Wrong Item,Refund or Cancel,Warns Against
+1648b503676883c70854279700e3cfc3,fresh,Good Product,No Request,Not Stated
+7dcb3c2cc15f5bcb73f79ee65a917b0f,fresh,Missing Item,Send Missing Item,Not Stated
+f3f0bc4d599d1d5251f1b37cec7b407e,fresh,Poor Quality,No Request,Recommends
+92636fba2bec02c660ed866c0ab6f4bd,fresh,Missing Item,Send Missing Item,Not Stated
+5d6e9993ecc20a59e637ce711858d081,fresh,Not Received,Get My Order,Not Stated
+c2fb804b4b295e3dbb9bbd7388946e32,fresh,Poor Quality,No Request,Not Stated
+dec6267e55fe1ef26725cbd4c28d9a90,fresh,Missing Item,Send Missing Item,Not Stated
+1fba572d64e0fa6d6bbfdd06b5704e6c,fresh,Not Received,Get My Order,Not Stated
+2f91341b841ba610e8981cabfcef4989,fresh,Good Delivery,No Request,Recommends
+4ff3fc0a3d6e628acc27a25e1b6ed687,fresh,Not Received,Get My Order,Not Stated
+4fb22a6181117d7a0532aab46cef0e03,fresh,Not Received,Get My Order,Not Stated
+c5222412ad9d123721c453c7c21a6cfa,fresh,Late Delivery,No Request,Not Stated
+4c08f008753759d67d8ef45942f1a891,fresh,Good Delivery,No Request,Not Stated
+21dc00cebbf91043aad476465c49c42f,fresh,Not Received,Get My Order,Not Stated
+777e12368d3bb5d1b085cdbc60c6f910,fresh,Good Product,No Request,Not Stated
+d8871dabf991b93f323970274f492e85,fresh,Missing Item,Send Missing Item,Not Stated
+d12bc53f5678ff02dd4b2e82bae44705,fresh,Wrong Item,No Request,Not Stated
+713036f22edb8c69c825dc2d0786056a,fresh,Good Delivery,No Request,Not Stated
+b9fffd14dc2869d69f441ff3c8f34bab,fresh,Not Received,Get My Order,Not Stated
+f5406ee32e8586e5a8834586c65c4187,fresh,Good Delivery,No Request,Recommends
+5b0b2aa2743719f29545ae7a34007b8f,fresh,Good Delivery,No Request,Not Stated
+2bb80d6b50b07a73fb5a18dffecbd3ce,fresh,Late Delivery,No Request,Not Stated
+9c78e72b5160190f45195d6ecf7875dc,fresh,Not Received,Get My Order,Not Stated
+25f22c7921c0a8d9aece054f7daab2b8,fresh,Damaged or Defective,No Request,Not Stated
+8d0ae84c25c48ed1b0ecf1eb0b834c5a,fresh,Good Delivery,No Request,Not Stated
+efcba885fdb0eaeb673bd9b42cf06be4,fresh,Damaged or Defective,Exchange or Return,Not Stated
+3a0502bcad9a327ac5dd125865643c49,fresh,Good Product,No Request,Not Stated
+d199e49e9cd642beda8a36b85fd6d51d,fresh,Poor Quality,No Request,Not Stated
+8d2e2f8961edaf0d8c1af2217a872726,fresh,Not Received,Get My Order,Not Stated
+3e08073801107359115073f8d03b595b,fresh,Poor Quality,No Request,Warns Against
+af7ae6bafcf0885e40e8c5fd1ef4c745,fresh,Good Delivery,No Request,Not Stated
+b07680c80c64e1f1ca41d4337b5e773a,fresh,Not Received,Get My Order,Not Stated
+ec8e9a10b613682c45e614fd392bb666,fresh,Good Product,No Request,Not Stated
+94f6265a57323f7ddf9795f2d46a50e8,fresh,Wrong Item,No Request,Not Stated
+a0f7769c320fd4c1900add6490eab094,fresh,Wrong Item,No Request,Not Stated
+2f53a7c846aa70472520bd18b081ebbb,fresh,Poor Quality,No Request,Not Stated
+aebaac58f78e552681094063704db84c,fresh,Poor Quality,No Request,Recommends
+cb415863b9b9ae1341b2deaebdc88c9b,fresh,Late Delivery,No Request,Not Stated
+5bbd189785115bc937623b13f25fcb78,fresh,Not Received,Get My Order,Not Stated
+9f1887ee4f71cd4db972aeac47ca54f7,fresh,Not Received,Get My Order,Not Stated
+c0b4ecd5c557f1672e88baf19be9d037,fresh,Unclear,No Request,Not Stated
+09e04558408bf0fe846b66132dc5d64a,fresh,Late Delivery,No Request,Warns Against
+f3069a416e71d0fd68d9489752b6fe41,fresh,Late Delivery,Get My Order,Not Stated
+3b075cdef3ce549b7e7b8d6b4678ebd8,fresh,Missing Item,Send Missing Item,Not Stated
+87fdbf51d1ca05cd443a8cbc44c1f5ee,fresh,Not Received,Get My Order,Not Stated
+002f19a65a2ddd70a090297872e6d64e,fresh,Not Received,Get My Order,Not Stated
+f55dcacbda42aa97458735683d9fbb76,fresh,Other Complaint,No Request,Not Stated
+7ecf083716ec54fd45fc322a9ecd0e23,fresh,General Praise,No Request,Recommends
+793d395a896de12a846ed4f345bce550,fresh,Not Received,Get My Order,Not Stated
+50aee6309ac7a0d4fd5c78ac0d4e5404,fresh,Not Received,Get My Order,Not Stated
+44c86e534686d17733facffd8201375d,fresh,Poor Quality,No Request,Recommends
+88d3ffbd9471d0ba780fd0370a0d7892,fresh,Poor Quality,Refund or Cancel,Warns Against
+e45cd17d2a71cf962914a543d8cca5b6,fresh,Other Complaint,No Request,Warns Against
+d0854383bd7f07269443ac3d3251b20e,fresh,Good Product,No Request,Recommends
+d664b2039deb4f567ef5367877766cf6,fresh,Missing Item,Send Missing Item,Warns Against
+5b9e9502eca103a28ea22a94c65e3950,fresh,Not Received,Get My Order,Not Stated
+24d3148ec0762872918b6c2805afac45,fresh,Other Complaint,No Request,Not Stated
+9e404de5caad33c6cbff720e0d721008,fresh,Not Received,Get My Order,Not Stated
+28cd3c544253ce946b65fbba1e51b05c,fresh,Other Complaint,Refund or Cancel,Not Stated
+1d4e3c08acd5f70230aa904ef3cb86e3,fresh,Not Received,Get My Order,Not Stated
+ccb493a84cad1ba5ce523d205f00d987,fresh,Missing Item,Send Missing Item,Recommends
+b85a7527aeed7648354efec94c8db7fd,fresh,Good Product,No Request,Not Stated
+459a7160018ed718a744f12b450a46c5,fresh,Other Complaint,No Request,Warns Against
+28f8288537a74aeec728c4d0119a3632,fresh,General Praise,No Request,Not Stated
+dee6298ce7d1fb2645141ef9972157aa,fresh,General Praise,No Request,Recommends
+ced41f3dceaa40cd6e2168c43527b29a,fresh,Poor Quality,No Request,Not Stated
+92af9bafd80bcd2636471ac01bc77f60,fresh,Good Delivery,No Request,Recommends
+181ba9a81073ea2d653d9a7338f4cf98,fresh,Wrong Item,No Request,Not Stated

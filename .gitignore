@@ -1,0 +1,9 @@
+# the SQLite database is built from Dataset/ by sql/load_olist.py, not stored
+sql/*.db
+
+# written by the last cell of the notebook
+Dataset/olist_orders_clean.csv
+
+# Python
+__pycache__/
+*.pyc
